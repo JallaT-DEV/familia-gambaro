@@ -1,0 +1,1802 @@
+0 HEAD
+1 SOUR GAMBARO
+2 NAME Acervo da família Gambaro
+1 SUBM @U1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG Portuguese
+0 @U1@ SUBM
+1 NAME Acervo da família Gambaro
+0 @I1@ INDI
+1 NAME Giuseppe /Gambaro/
+1 SEX M
+1 SOUR @S22@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Maria Teresa /Celi/
+1 SEX F
+1 SOUR @S22@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Fosca /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 28 DEC 1830
+2 PLAC Noale, Venezia, Itália
+2 SOUR @S22@
+1 SOUR @S22@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F1@
+0 @I4@ INDI
+1 NAME Valentino /Vian/
+1 SEX M
+1 SOUR @S22@
+1 SOUR @S69@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F2@
+0 @I5@ INDI
+1 NAME Lucia /Pellizzon/
+1 SEX F
+1 SOUR @S22@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F2@
+0 @I6@ INDI
+1 NAME Giovanni /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 7 FEB 1828
+2 PLAC Noale, Venezia, Itália
+2 SOUR @S22@
+1 DEAT
+2 DATE BEF APR 1908
+2 PLAC Monte Sião, Minas Gerais, Brasil
+2 SOUR @S57@
+1 SOUR @S22@
+1 SOUR @S23@
+1 SOUR @S30@
+1 SOUR @S32@
+1 SOUR @S33@
+1 SOUR @S40@
+1 SOUR @S41@
+1 SOUR @S47@
+2 QUAY 1
+2 NOTE Só o índice, sem a imagem
+1 SOUR @S57@
+1 SOUR @S69@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F1@
+1 FAMS @F3@
+0 @I7@ INDI
+1 NAME Regina /Vian/
+1 SEX F
+1 BIRT
+2 DATE 12 AUG 1839
+2 PLAC Noale, Venezia, Itália
+2 SOUR @S22@
+1 DEAT
+2 DATE 18 SEP 1921
+2 PLAC Monte Sião, Minas Gerais, Brasil
+2 SOUR @S69@
+1 SOUR @S22@
+1 SOUR @S23@
+1 SOUR @S30@
+1 SOUR @S33@
+1 SOUR @S40@
+1 SOUR @S41@
+1 SOUR @S47@
+2 QUAY 1
+2 NOTE Só o índice, sem a imagem
+1 SOUR @S57@
+1 SOUR @S69@
+1 SOUR @S79@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F2@
+1 FAMS @F3@
+0 @I8@ INDI
+1 NAME Candido /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 19 SEP 1859
+2 PLAC Noale, Venezia, Itália
+2 SOUR @S23@
+1 SOUR @S23@
+1 SOUR @S33@
+1 SOUR @S38@
+1 SOUR @S46@
+1 SOUR @S52@
+1 SOUR @S60@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F3@
+1 FAMS @F4@
+0 @I9@ INDI
+1 NAME Clementina /Bortolato/
+1 SEX F
+1 BIRT
+2 DATE 4 MAR 1856
+2 PLAC Scorzè, Venezia, Itália
+2 SOUR @S23@
+1 SOUR @S23@
+1 SOUR @S33@
+1 SOUR @S38@
+1 SOUR @S46@
+1 SOUR @S52@
+1 SOUR @S60@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F4@
+0 @I10@ INDI
+1 NAME Emilio Cesare /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 3 OCT 1882
+2 PLAC Padova, Itália
+2 SOUR @S23@
+1 SOUR @S23@
+1 SOUR @S33@
+1 SOUR @S38@
+1 SOUR @S52@
+1 SOUR @S63@
+1 SOUR @S67@
+1 SOUR @S68@
+1 SOUR @S80@
+2 QUAY 1
+2 NOTE Árvore on-line coletiva
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F4@
+1 FAMS @F5@
+0 @I11@ INDI
+1 NAME Carolina /Favaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1884
+1 SOUR @S52@
+1 SOUR @S63@
+1 SOUR @S67@
+1 SOUR @S68@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F5@
+0 @I12@ INDI
+1 NAME João /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 21 JAN 1914
+2 PLAC Ouro Fino, Minas Gerais, Brasil
+2 SOUR @S63@
+1 DEAT
+2 DATE MAR 1918
+2 PLAC Ouro Fino, Minas Gerais, Brasil
+2 SOUR @S63@
+1 SOUR @S63@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F5@
+0 @I13@ INDI
+1 NAME Antonio /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 5 JAN 1919
+2 PLAC Ouro Fino, Minas Gerais, Brasil
+2 SOUR @S67@
+1 DEAT
+2 DATE 22 JUL 1921
+2 PLAC Monte Sião, Minas Gerais, Brasil
+2 SOUR @S68@
+1 SOUR @S67@
+1 SOUR @S68@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F5@
+0 @I14@ INDI
+1 NAME Giuseppe /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 28 JUN 1884
+2 PLAC Legnaro, Padova, Itália
+2 SOUR @S33@
+1 SOUR @S33@
+1 SOUR @S38@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F4@
+0 @I15@ INDI
+1 NAME Maria Elvira /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 9 OCT 1887
+2 PLAC Ponte San Nicolò, Padova, Itália
+2 SOUR @S33@
+1 SOUR @S33@
+1 SOUR @S38@
+1 SOUR @S61@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F4@
+0 @I16@ INDI
+1 NAME Josepha /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 2 SEP 1893
+2 PLAC Monte Sião, Minas Gerais, Brasil
+2 SOUR @S46@
+1 SOUR @S46@
+1 SOUR @S60@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F4@
+0 @I17@ INDI
+1 NAME Girolamo /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 14 FEB 1863
+2 PLAC Noale, Venezia, Itália
+2 SOUR @S22@
+1 SOUR @S22@
+1 SOUR @S32@
+1 SOUR @S40@
+1 SOUR @S41@
+1 SOUR @S61@
+1 SOUR @S63@
+1 SOUR @S79@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F3@
+1 FAMS @F6@
+0 @I18@ INDI
+1 NAME Giacoma /Longato/
+1 SEX F
+1 BIRT
+2 DATE 28 APR 1867
+2 PLAC Altichiero, Padova, Itália
+2 SOUR @S22@
+1 SOUR @S22@
+1 SOUR @S32@
+1 SOUR @S40@
+1 SOUR @S41@
+1 SOUR @S61@
+1 SOUR @S63@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F6@
+0 @I19@ INDI
+1 NAME Luiza /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE APR 1913
+1 SOUR @S61@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F6@
+0 @I20@ INDI
+1 NAME Ernesto Giuseppe /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 30 AUG 1888
+2 PLAC Montà, Padova, Itália
+2 SOUR @S32@
+1 SOUR @S32@
+1 SOUR @S40@
+1 SOUR @S41@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F6@
+0 @I21@ INDI
+1 NAME Maria Clorinda /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE OCT 1889
+2 PLAC Montà, Padova, Itália
+2 SOUR @S32@
+1 SOUR @S32@
+1 SOUR @S40@
+1 SOUR @S41@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F6@
+0 @I22@ INDI
+1 NAME Colombo /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1890
+1 SOUR @S40@
+1 SOUR @S41@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Vínculo com os pais: provável
+1 FAMC @F6@
+0 @I23@ INDI
+1 NAME Giovanni /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 6 OCT 1865
+2 PLAC Noale, Venezia, Itália
+2 SOUR @S22@
+1 DEAT
+2 DATE 20 OCT 1888
+2 PLAC Montà, Padova, Itália
+2 SOUR @S30@
+1 SOUR @S22@
+1 SOUR @S30@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F3@
+0 @I24@ INDI
+1 NAME Maria Antonia /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 27 AUG 1870
+2 PLAC Noale, Venezia, Itália
+2 SOUR @S22@
+1 DEAT
+2 DATE 1 AUG 1884
+2 PLAC Montà, Padova, Itália
+2 SOUR @S22@
+1 SOUR @S22@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F3@
+0 @I25@ INDI
+1 NAME Carolina /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 12 OCT 1872
+2 PLAC Noale, Venezia, Itália
+2 SOUR @S22@
+1 SOUR @S22@
+1 SOUR @S40@
+1 SOUR @S41@
+1 SOUR @S70@
+1 SOUR @S79@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F3@
+1 FAMS @F7@
+0 @I26@ INDI
+1 NAME Camillo /Bressan/
+1 SEX M
+1 BIRT
+2 DATE ABT 1870
+1 DEAT
+2 DATE 1 JAN 1922
+2 PLAC Monte Sião, Minas Gerais, Brasil
+2 SOUR @S70@
+1 SOUR @S70@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F7@
+0 @I27@ INDI
+1 NAME Teresa /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 27 MAY 1875
+2 PLAC Noale, Venezia, Itália
+2 SOUR @S22@
+1 SOUR @S22@
+1 SOUR @S40@
+1 SOUR @S41@
+1 SOUR @S64@
+1 SOUR @S66@
+1 SOUR @S79@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F3@
+0 @I28@ INDI
+1 NAME Luigi Benedetto /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 8 OCT 1879
+2 PLAC Pionca, Vigonza, Padova, Itália
+2 SOUR @S22@
+1 DEAT
+2 DATE 30 NOV 1881
+2 PLAC Brentelle, Padova, Itália
+2 SOUR @S21@
+3 QUAY 2
+3 NOTE Provável: o boletim não diz o nome dos pais, mas a data é a mesma da folha de família
+1 SOUR @S21@
+2 QUAY 2
+2 NOTE Provável: o boletim não diz o nome dos pais, mas a data é a mesma da folha de família
+1 SOUR @S22@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F3@
+0 @I29@ INDI
+1 NAME Raimondo /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1867
+1 SOUR @S22@
+1 SOUR @S40@
+1 SOUR @S41@
+1 SOUR @S47@
+2 QUAY 1
+2 NOTE Só o índice, sem a imagem
+1 SOUR @S57@
+1 SOUR @S59@
+2 QUAY 2
+2 NOTE Registro original; que Giovanni seja João, marido de Geralda, é provável
+1 SOUR @S62@
+1 SOUR @S64@
+1 SOUR @S66@
+1 SOUR @S67@
+1 SOUR @S73@
+2 QUAY 1
+2 NOTE Só o índice, sem a imagem
+1 SOUR @S79@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 SOUR @S80@
+2 QUAY 1
+2 NOTE Árvore on-line coletiva
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Na folha de Pádua, o filho desta idade se chama Giacomo, nascido em 24 de outubro de 1867. Deve ser ele: o casamento de 1908 diz que Raimondo nasceu em Noale, filho dos mesmos pais
+1 FAMC @F3@
+1 FAMS @F8@
+1 FAMS @F10@
+0 @I30@ INDI
+1 NAME Luiza /Favaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1877
+1 DEAT
+2 DATE 5 MAR 1903
+2 SOUR @S47@
+3 QUAY 1
+3 NOTE Só o índice, sem a imagem
+1 SOUR @S47@
+2 QUAY 1
+2 NOTE Só o índice, sem a imagem
+1 SOUR @S79@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 NOTE Grau de prova: provável
+1 FAMS @F8@
+0 @I31@ INDI
+1 NAME Luigi /Zambolin/
+1 SEX M
+1 SOUR @S57@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F9@
+0 @I32@ INDI
+1 NAME Antonia /Peccolo/
+1 SEX F
+1 SOUR @S57@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F9@
+0 @I33@ INDI
+1 NAME Eugenia /Zambolin/
+1 SEX F
+1 BIRT
+2 DATE ABT 1871
+1 SOUR @S57@
+1 SOUR @S59@
+2 QUAY 2
+2 NOTE Registro original; que Giovanni seja João, marido de Geralda, é provável
+1 SOUR @S62@
+1 SOUR @S66@
+1 SOUR @S67@
+1 SOUR @S73@
+2 QUAY 1
+2 NOTE Só o índice, sem a imagem
+1 SOUR @S79@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F9@
+1 FAMS @F10@
+0 @I34@ INDI
+1 NAME Anna /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 14 JUN 1908
+1 SOUR @S62@
+1 SOUR @S73@
+2 QUAY 1
+2 NOTE Só o índice, sem a imagem
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F10@
+0 @I35@ INDI
+1 NAME Maria /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1910
+1 SOUR @S62@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F10@
+0 @I36@ INDI
+1 NAME Luigi /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1911
+1 SOUR @S62@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F10@
+0 @I37@ INDI
+1 NAME José Joaquim de /Mendonça/
+1 SEX M
+1 SOUR @S53@
+1 SOUR @S55@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F11@
+0 @I38@ INDI
+1 NAME Francisca Carolina Alves de /Mendonça/
+1 SEX F
+1 SOUR @S53@
+1 SOUR @S55@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F11@
+0 @I39@ INDI
+1 NAME Messias Pinto /Ramalho/
+1 SEX M
+1 BIRT
+2 DATE ABT 1847
+1 DEAT
+2 DATE DEC 1902
+1 SOUR @S53@
+1 SOUR @S54@
+1 SOUR @S55@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F12@
+0 @I40@ INDI
+1 NAME Anna Candida de /Carvalho/
+1 SEX F
+1 SOUR @S53@
+1 SOUR @S54@
+1 SOUR @S55@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F12@
+0 @I41@ INDI
+1 NAME José Januário de /Mendonça/
+1 SEX M
+1 BIRT
+2 DATE ABT 1879
+1 SOUR @S53@
+1 SOUR @S65@
+1 SOUR @S78@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 SOUR @S80@
+2 QUAY 1
+2 NOTE Árvore on-line coletiva
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F11@
+1 FAMS @F13@
+0 @I42@ INDI
+1 NAME Joanna Pinto de /Carvalho/
+1 SEX F
+1 BIRT
+2 DATE ABT 1882
+1 DEAT
+2 DATE 15 JAN 1922
+2 PLAC Ouro Fino, Minas Gerais, Brasil
+2 SOUR @S80@
+3 QUAY 1
+3 NOTE Árvore on-line coletiva
+1 SOUR @S53@
+1 SOUR @S65@
+1 SOUR @S78@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 SOUR @S80@
+2 QUAY 1
+2 NOTE Árvore on-line coletiva
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F12@
+1 FAMS @F13@
+0 @I43@ INDI
+1 NAME João /Gâmbaro/
+1 SEX M
+1 BIRT
+2 DATE 26 AUG 1911
+2 PLAC Padova, Itália
+2 SOUR @S59@
+3 QUAY 2
+3 NOTE Registro original; que Giovanni seja João, marido de Geralda, é provável
+1 DEAT
+2 DATE 27 JAN 1999
+2 PLAC Campinas, São Paulo, Brasil
+2 SOUR @S78@
+3 QUAY 1
+3 NOTE Árvore on-line, sem documento
+1 SOUR @S59@
+2 QUAY 2
+2 NOTE Registro original; que Giovanni seja João, marido de Geralda, é provável
+1 SOUR @S78@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 SOUR @S79@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 SOUR @S80@
+2 QUAY 1
+2 NOTE Árvore on-line coletiva
+1 NOTE Grau de prova: a família confirma o nome e o filho Raimundo; o nascimento e os pais vêm do registro de Pádua, de 1911, que é provavelmente o dele; a morte vem de uma árvore on-line
+1 NOTE Vínculo com os pais: provável
+1 FAMC @F10@
+1 FAMS @F14@
+0 @I44@ INDI
+1 NAME Geralda /Mendonça/
+1 SEX F
+1 BIRT
+2 DATE 13 SEP 1916
+2 PLAC Ouro Fino, Minas Gerais, Brasil
+2 SOUR @S65@
+1 DEAT
+2 DATE 9 APR 1998
+2 PLAC Campinas, São Paulo, Brasil
+2 SOUR @S78@
+3 QUAY 1
+3 NOTE Árvore on-line, sem documento
+1 SOUR @S65@
+1 SOUR @S78@
+2 QUAY 1
+2 NOTE Árvore on-line, sem documento
+1 SOUR @S80@
+2 QUAY 1
+2 NOTE Árvore on-line coletiva
+1 NOTE Grau de prova: a família confirma o nome e o filho Raimundo; o nascimento e os pais vêm do batismo de 1916, que é provavelmente o dela; a morte vem de uma árvore on-line
+1 NOTE Vínculo com os pais: provável
+1 FAMC @F13@
+1 FAMS @F14@
+0 @I45@ INDI
+1 NAME Raimundo /Gâmbaro/
+1 SEX M
+1 FAMC @F14@
+1 FAMS @F15@
+0 @I46@ INDI
+1 NAME Marinez /Barreiro/
+1 NAME Marinez Barreiro /Gambaro/
+2 TYPE married
+1 SEX F
+1 FAMS @F15@
+0 @I47@ INDI
+1 NAME Daliana /Gambaro/
+1 NAME Daliana Gambaro /Farjallat/
+2 TYPE married
+1 SEX F
+1 FAMC @F15@
+1 FAMS @F16@
+0 @I48@ INDI
+1 NAME Rafael Gambaro /Farjallat/
+1 SEX M
+1 FAMC @F16@
+0 @I49@ INDI
+1 NAME Santo /Gambaro/
+1 SEX M
+1 SOUR @S13@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F17@
+0 @I50@ INDI
+1 NAME Giovanni /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1748
+1 SOUR @S10@
+1 SOUR @S11@
+1 SOUR @S13@
+1 SOUR @S14@
+1 SOUR @S15@
+1 SOUR @S16@
+1 SOUR @S17@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Vínculo com os pais: provável
+1 FAMC @F17@
+1 FAMS @F18@
+1 FAMS @F19@
+0 @I51@ INDI
+1 NAME Mattia /Chinelato/
+1 SEX F
+1 SOUR @S10@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F18@
+0 @I52@ INDI
+1 NAME Michiele /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1778
+1 SOUR @S16@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F19@
+1 FAMS @F20@
+0 @I53@ INDI
+1 NAME Teresa /Vian/
+1 SEX F
+1 BIRT
+2 DATE ABT 1778
+1 SOUR @S16@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F20@
+0 @I54@ INDI
+1 NAME Luigia /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 11 APR 1813
+2 PLAC Moniego, Noale, Venezia, Itália
+2 SOUR @S16@
+1 SOUR @S16@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F20@
+0 @I55@ INDI
+1 NAME Santo Gambaro /(1783)/
+1 SEX M
+1 BIRT
+2 DATE ABT 1783
+1 SOUR @S9@
+1 SOUR @S11@
+1 SOUR @S12@
+1 SOUR @S15@
+1 SOUR @S16@
+1 SOUR @S17@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F19@
+1 FAMS @F21@
+0 @I56@ INDI
+1 NAME Domenica /Favaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1784
+1 SOUR @S9@
+1 SOUR @S11@
+1 SOUR @S12@
+1 SOUR @S15@
+1 SOUR @S17@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F21@
+0 @I57@ INDI
+1 NAME Giacomo /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE 28 SEP 1806
+2 PLAC Moniego, Noale, Venezia, Itália
+2 SOUR @S9@
+1 DEAT
+2 DATE 19 AUG 1807
+2 PLAC Moniego, Noale, Venezia, Itália
+2 SOUR @S11@
+1 SOUR @S9@
+1 SOUR @S11@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F21@
+0 @I58@ INDI
+1 NAME Elisabetta /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 16 MAY 1808
+2 PLAC Moniego, Noale, Venezia, Itália
+2 SOUR @S12@
+1 SOUR @S12@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F21@
+0 @I59@ INDI
+1 NAME Anna Gambaro /(1810)/
+1 SEX F
+1 BIRT
+2 DATE 13 NOV 1810
+2 PLAC Moniego, Noale, Venezia, Itália
+2 SOUR @S15@
+1 SOUR @S15@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F21@
+0 @I60@ INDI
+1 NAME Angela /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 6 JUN 1813
+2 PLAC Moniego, Noale, Venezia, Itália
+2 SOUR @S17@
+1 SOUR @S17@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F21@
+0 @I61@ INDI
+1 NAME Anna /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE 20 NOV 1786
+2 SOUR @S10@
+1 SOUR @S10@
+1 SOUR @S14@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Vínculo com os pais: provável
+1 FAMC @F18@
+1 FAMS @F22@
+0 @I62@ INDI
+1 NAME Giovanni /Favaro/
+1 SEX M
+1 BIRT
+2 DATE 30 APR 1785
+2 SOUR @S10@
+1 SOUR @S10@
+1 SOUR @S14@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F22@
+0 @I63@ INDI
+1 NAME Tomaso /Favaro/
+1 SEX M
+1 BIRT
+2 DATE 5 SEP 1809
+2 PLAC Scorzè, Venezia, Itália
+2 SOUR @S14@
+1 DEAT
+2 DATE 8 OCT 1809
+2 PLAC Scorzè, Venezia, Itália
+2 SOUR @S14@
+1 SOUR @S14@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F22@
+0 @I64@ INDI
+1 NAME Tomaso /Favaro/
+1 SEX M
+1 BIRT
+2 DATE 17 APR 1811
+2 PLAC Scorzè, Venezia, Itália
+2 SOUR @S14@
+1 DEAT
+2 DATE 23 SEP 1811
+2 PLAC Scorzè, Venezia, Itália
+2 SOUR @S14@
+1 SOUR @S14@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F22@
+0 @I65@ INDI
+1 NAME Giacomo /Favaro/
+1 SEX M
+1 BIRT
+2 DATE 9 NOV 1812
+2 PLAC Scorzè, Venezia, Itália
+2 SOUR @S14@
+1 SOUR @S14@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F22@
+0 @I66@ INDI
+1 NAME Gio Batta /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1847
+1 SOUR @S29@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F23@
+0 @I67@ INDI
+1 NAME Maria
+1 SEX F
+1 BIRT
+2 DATE ABT 1848
+1 SOUR @S29@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F23@
+0 @I68@ INDI
+1 NAME Emilia /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1870
+1 SOUR @S29@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F23@
+0 @I69@ INDI
+1 NAME Cesira /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1872
+1 SOUR @S29@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F23@
+0 @I70@ INDI
+1 NAME Giuseppina /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1874
+1 SOUR @S29@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F23@
+0 @I71@ INDI
+1 NAME Doralice /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1878
+1 SOUR @S29@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F23@
+0 @I72@ INDI
+1 NAME Genoveffa /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1880
+1 SOUR @S29@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F23@
+0 @I73@ INDI
+1 NAME Cesicana /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1883
+1 SOUR @S29@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F23@
+0 @I74@ INDI
+1 NAME Giulietta /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1886
+1 SOUR @S29@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F23@
+0 @I75@ INDI
+1 NAME Pietro /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1869
+1 SOUR @S48@
+1 SOUR @S49@
+1 SOUR @S50@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F24@
+0 @I76@ INDI
+1 NAME Annunziata
+1 SEX F
+1 BIRT
+2 DATE ABT 1872
+1 SOUR @S48@
+1 SOUR @S49@
+1 SOUR @S50@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F24@
+0 @I77@ INDI
+1 NAME Celeste /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1827
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F25@
+0 @I78@ INDI
+1 NAME Teresa
+1 SEX F
+1 BIRT
+2 DATE ABT 1826
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F25@
+0 @I79@ INDI
+1 NAME Giovanni /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1853
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F25@
+1 FAMS @F26@
+0 @I80@ INDI
+1 NAME Rosa
+1 SEX F
+1 BIRT
+2 DATE ABT 1853
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F26@
+0 @I81@ INDI
+1 NAME Antonio /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1861
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F25@
+1 FAMS @F27@
+0 @I82@ INDI
+1 NAME Filomena
+1 SEX F
+1 BIRT
+2 DATE ABT 1867
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F27@
+0 @I83@ INDI
+1 NAME Giuseppina /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1879
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Deve ser da geração dos netos de Celeste Gambaro. O livro escreve “Sobr.” e não diz quem são os pais
+0 @I84@ INDI
+1 NAME Filomena /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1882
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Deve ser da geração dos netos de Celeste Gambaro. O livro escreve “Sobr.” e não diz quem são os pais
+0 @I85@ INDI
+1 NAME Giuseppe /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1883
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Deve ser da geração dos netos de Celeste Gambaro. O livro escreve “Sobr.” e não diz quem são os pais
+0 @I86@ INDI
+1 NAME Luigi /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1884
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Deve ser da geração dos netos de Celeste Gambaro. O livro escreve “Sobr.” e não diz quem são os pais
+0 @I87@ INDI
+1 NAME Amalia /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1885
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Deve ser da geração dos netos de Celeste Gambaro. O livro escreve “Sobr.” e não diz quem são os pais
+0 @I88@ INDI
+1 NAME Pietro /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1888
+1 SOUR @S31@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Deve ser da geração dos netos de Celeste Gambaro. O livro escreve “Sobr.” e não diz quem são os pais
+0 @I89@ INDI
+1 NAME Teresa
+1 SEX F
+1 BIRT
+2 DATE ABT 1826
+1 SOUR @S45@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F28@
+0 @I90@ INDI
+1 NAME Vittorio /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1861
+1 SOUR @S45@
+1 SOUR @S56@
+2 QUAY 1
+2 NOTE Hipótese: pode ser outro Vittorio
+1 SOUR @S75@
+2 QUAY 1
+2 NOTE Hipótese: pode ser outra família
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F28@
+1 FAMS @F29@
+0 @I91@ INDI
+1 NAME Regina
+1 SEX F
+1 BIRT
+2 DATE ABT 1862
+1 SOUR @S45@
+1 SOUR @S75@
+2 QUAY 1
+2 NOTE Hipótese: pode ser outra família
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F29@
+0 @I92@ INDI
+1 NAME Marietta /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1887
+1 SOUR @S45@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F29@
+0 @I93@ INDI
+1 NAME Geremia /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1890
+1 SOUR @S45@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F29@
+0 @I94@ INDI
+1 NAME Dante /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1892
+1 SOUR @S45@
+1 SOUR @S75@
+2 QUAY 1
+2 NOTE Hipótese: pode ser outra família
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F29@
+0 @I95@ INDI
+1 NAME Lorenzo /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1855
+1 SOUR @S34@
+2 QUAY 2
+2 NOTE Muito provável, não provado: nenhum registro junta a família de Boara com a da Hospedaria
+1 SOUR @S36@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F30@
+0 @I96@ INDI
+1 NAME Teresa
+1 SEX F
+1 BIRT
+2 DATE ABT 1851
+1 SOUR @S34@
+2 QUAY 2
+2 NOTE Muito provável, não provado: nenhum registro junta a família de Boara com a da Hospedaria
+1 SOUR @S36@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F30@
+0 @I97@ INDI
+1 NAME Rosa /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1876
+1 SOUR @S34@
+2 QUAY 2
+2 NOTE Muito provável, não provado: nenhum registro junta a família de Boara com a da Hospedaria
+1 SOUR @S36@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F30@
+0 @I98@ INDI
+1 NAME Emilio /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1879
+1 SOUR @S34@
+2 QUAY 2
+2 NOTE Muito provável, não provado: nenhum registro junta a família de Boara com a da Hospedaria
+1 SOUR @S36@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F30@
+0 @I99@ INDI
+1 NAME Albina /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1884
+1 SOUR @S34@
+2 QUAY 2
+2 NOTE Muito provável, não provado: nenhum registro junta a família de Boara com a da Hospedaria
+1 SOUR @S36@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F30@
+0 @I100@ INDI
+1 NAME Emilio /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1888
+1 SOUR @S34@
+2 QUAY 2
+2 NOTE Muito provável, não provado: nenhum registro junta a família de Boara com a da Hospedaria
+1 SOUR @S36@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F30@
+0 @I101@ INDI
+1 NAME Veronica
+1 SEX F
+1 BIRT
+2 DATE ABT 1824
+1 SOUR @S27@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F31@
+0 @I102@ INDI
+1 NAME Flamino /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1859
+1 SOUR @S27@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F31@
+1 FAMS @F32@
+0 @I103@ INDI
+1 NAME Giulia
+1 SEX F
+1 BIRT
+2 DATE ABT 1864
+1 SOUR @S27@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F32@
+0 @I104@ INDI
+1 NAME Attilio /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1883
+1 SOUR @S27@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F32@
+0 @I105@ INDI
+1 NAME Maria /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1886
+1 SOUR @S27@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMC @F32@
+0 @I106@ INDI
+1 NAME Salvatore /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1858
+1 SOUR @S26@
+1 NOTE Grau de prova: comprovado por documento
+0 @I107@ INDI
+1 NAME Rosario
+1 SEX M
+1 BIRT
+2 DATE ABT 1874
+1 SOUR @S26@
+1 NOTE Grau de prova: comprovado por documento
+0 @I108@ INDI
+1 NAME Guglielmo /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1874
+1 SOUR @S35@
+1 NOTE Grau de prova: comprovado por documento
+0 @I109@ INDI
+1 NAME Marciliano /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1855
+1 SOUR @S44@
+1 NOTE Grau de prova: comprovado por documento
+1 NOTE Sobrenome duvidoso: pode ser o Massimiliano Gambari registrado em Juiz de Fora (hipótese)
+0 @I110@ INDI
+1 NAME José /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1851
+1 SOUR @S51@
+1 NOTE Grau de prova: provável
+1 FAMS @F33@
+0 @I111@ INDI
+1 NAME Conceição
+1 SEX F
+1 BIRT
+2 DATE ABT 1864
+1 SOUR @S51@
+1 NOTE Grau de prova: comprovado por documento
+1 FAMS @F33@
+0 @I112@ INDI
+1 NAME Dolores /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1884
+1 SOUR @S51@
+1 NOTE Grau de prova: provável
+1 FAMC @F33@
+0 @I113@ INDI
+1 NAME José /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1886
+1 SOUR @S51@
+1 NOTE Grau de prova: provável
+1 NOTE Vínculo com os pais: provável
+1 FAMC @F33@
+0 @I114@ INDI
+1 NAME Raphael /Gambaro/
+1 SEX M
+1 BIRT
+2 DATE ABT 1889
+1 SOUR @S51@
+1 NOTE Grau de prova: provável
+1 NOTE Vínculo com os pais: provável
+1 FAMC @F33@
+0 @I115@ INDI
+1 NAME Conceição /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1891
+1 SOUR @S51@
+1 NOTE Grau de prova: provável
+1 NOTE Vínculo com os pais: provável
+1 FAMC @F33@
+0 @I116@ INDI
+1 NAME Joaquina /Gambaro/
+1 SEX F
+1 BIRT
+2 DATE ABT 1894
+1 SOUR @S51@
+1 NOTE Grau de prova: provável
+1 NOTE Vínculo com os pais: provável
+1 FAMC @F33@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I6@
+1 CHIL @I3@
+0 @F2@ FAM
+1 HUSB @I4@
+1 WIFE @I5@
+1 CHIL @I7@
+0 @F3@ FAM
+1 HUSB @I6@
+1 WIFE @I7@
+1 CHIL @I8@
+1 CHIL @I17@
+1 CHIL @I23@
+1 CHIL @I29@
+1 CHIL @I24@
+1 CHIL @I25@
+1 CHIL @I27@
+1 CHIL @I28@
+0 @F4@ FAM
+1 HUSB @I8@
+1 WIFE @I9@
+1 CHIL @I10@
+1 CHIL @I14@
+1 CHIL @I15@
+1 CHIL @I16@
+1 MARR
+2 DATE 7 MAY 1882
+2 PLAC Padova, Itália
+2 SOUR @S23@
+0 @F5@ FAM
+1 HUSB @I10@
+1 WIFE @I11@
+1 CHIL @I12@
+1 CHIL @I13@
+1 MARR
+2 DATE 18 NOV 1900
+2 PLAC Monte Sião, Minas Gerais, Brasil
+2 SOUR @S52@
+0 @F6@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 CHIL @I20@
+1 CHIL @I21@
+1 CHIL @I22@
+1 CHIL @I19@
+1 MARR
+2 DATE 8 JUL 1888
+2 PLAC Padova, Itália
+2 SOUR @S22@
+0 @F7@ FAM
+1 HUSB @I26@
+1 WIFE @I25@
+0 @F8@ FAM
+1 HUSB @I29@
+1 WIFE @I30@
+1 MARR
+2 DATE 23 FEB 1895
+2 SOUR @S47@
+3 QUAY 1
+3 NOTE Só o índice, sem a imagem
+0 @F9@ FAM
+1 HUSB @I31@
+1 WIFE @I32@
+1 CHIL @I33@
+0 @F10@ FAM
+1 HUSB @I29@
+1 WIFE @I33@
+1 CHIL @I34@
+1 CHIL @I35@
+1 CHIL @I43@
+1 CHIL @I36@
+1 MARR
+2 DATE 23 APR 1908
+2 PLAC Padova, Itália
+2 SOUR @S57@
+0 @F11@ FAM
+1 HUSB @I37@
+1 WIFE @I38@
+1 CHIL @I41@
+0 @F12@ FAM
+1 HUSB @I39@
+1 WIFE @I40@
+1 CHIL @I42@
+0 @F13@ FAM
+1 HUSB @I41@
+1 WIFE @I42@
+1 CHIL @I44@
+1 MARR
+2 DATE 19 FEB 1901
+2 PLAC Santa Rita de Caldas, Minas Gerais, Brasil
+2 SOUR @S53@
+0 @F14@ FAM
+1 HUSB @I43@
+1 WIFE @I44@
+1 CHIL @I45@
+0 @F15@ FAM
+1 HUSB @I45@
+1 WIFE @I46@
+1 CHIL @I47@
+0 @F16@ FAM
+1 WIFE @I47@
+1 CHIL @I48@
+0 @F17@ FAM
+1 HUSB @I49@
+1 CHIL @I50@
+0 @F18@ FAM
+1 HUSB @I50@
+1 WIFE @I51@
+1 CHIL @I61@
+0 @F19@ FAM
+1 HUSB @I50@
+1 CHIL @I52@
+1 CHIL @I55@
+0 @F20@ FAM
+1 HUSB @I52@
+1 WIFE @I53@
+1 CHIL @I54@
+0 @F21@ FAM
+1 HUSB @I55@
+1 WIFE @I56@
+1 CHIL @I57@
+1 CHIL @I58@
+1 CHIL @I59@
+1 CHIL @I60@
+0 @F22@ FAM
+1 HUSB @I62@
+1 WIFE @I61@
+1 CHIL @I63@
+1 CHIL @I64@
+1 CHIL @I65@
+1 MARR
+2 DATE 3 FEB 1807
+2 PLAC Moniego, Noale, Venezia, Itália
+2 SOUR @S10@
+0 @F23@ FAM
+1 HUSB @I66@
+1 WIFE @I67@
+1 CHIL @I68@
+1 CHIL @I69@
+1 CHIL @I70@
+1 CHIL @I71@
+1 CHIL @I72@
+1 CHIL @I73@
+1 CHIL @I74@
+0 @F24@ FAM
+1 HUSB @I75@
+1 WIFE @I76@
+0 @F25@ FAM
+1 HUSB @I77@
+1 WIFE @I78@
+1 CHIL @I79@
+1 CHIL @I81@
+0 @F26@ FAM
+1 HUSB @I79@
+1 WIFE @I80@
+0 @F27@ FAM
+1 HUSB @I81@
+1 WIFE @I82@
+0 @F28@ FAM
+1 WIFE @I89@
+1 CHIL @I90@
+0 @F29@ FAM
+1 HUSB @I90@
+1 WIFE @I91@
+1 CHIL @I92@
+1 CHIL @I93@
+1 CHIL @I94@
+0 @F30@ FAM
+1 HUSB @I95@
+1 WIFE @I96@
+1 CHIL @I97@
+1 CHIL @I98@
+1 CHIL @I99@
+1 CHIL @I100@
+0 @F31@ FAM
+1 WIFE @I101@
+1 CHIL @I102@
+0 @F32@ FAM
+1 HUSB @I102@
+1 WIFE @I103@
+1 CHIL @I104@
+1 CHIL @I105@
+0 @F33@ FAM
+1 HUSB @I110@
+1 WIFE @I111@
+1 CHIL @I112@
+1 CHIL @I113@
+1 CHIL @I114@
+1 CHIL @I115@
+1 CHIL @I116@
+0 @S1@ SOUR
+1 TITL Um campo chamado Gambaro
+1 PUBL Andrea Gloria, Codice diplomatico padovano, Veneza, 1877. Documento 180, página 212
+1 NOTE https://archive.org/details/codicediplomati00glorgoog/page/n358/mode/1up
+0 @S2@ SOUR
+1 TITL Gambari de Milão
+1 PUBL Codice diplomatico della Lombardia medievale. Atos de 1090, 1097, 1176, 1177 e 1190
+1 NOTE https://www.lombardiabeniculturali.it/cdlm/edizioni/mi/morimondo-smaria1/carte/morim1090-01-00/
+0 @S3@ SOUR
+1 TITL Um Gambaro nas terras do arcebispo
+1 PUBL Il Registro della Curia Arcivescovile di Genova, Gênova, 1862. Páginas 248 e 252 a 254
+1 NOTE https://archive.org/details/attidellasocietl22cava/page/n263/mode/1up
+0 @S4@ SOUR
+1 TITL Andrea Gambaro, carpinteiro
+1 PUBL Riccardo Predelli, I libri commemoriali della Repubblica di Venezia, Veneza, 1876. Tomo I, número 76, página 19
+1 NOTE https://archive.org/details/i-libri-commemoriali-della-republica-di-venezia.-tomo-i/page/n49/mode/1up
+0 @S5@ SOUR
+1 TITL Ilario Gambaro, notário e ancião
+1 PUBL Liber iurium reipublicae Genuensis II, Turim, 1857. Documento 312, colunas 1157 e 1158
+1 NOTE https://archive.org/details/HistoriaePatriaeMonumenta9/page/n630/mode/1up
+0 @S6@ SOUR
+1 TITL Os Gambari nos conselhos de Chioggia
+1 PUBL Archivio Veneto, tomo XXIV, 1882. Carlo Bullo, Della cittadinanza di Chioggia, páginas 54 e 68
+1 NOTE https://archive.org/details/ArchivioVeneto24/page/n59/mode/1up
+0 @S7@ SOUR
+1 TITL Antonio Gambaro, notário em Veneza
+1 PUBL Nuovo Archivio Veneto, tomo XVI, 1898. Carlo Cipolla, página 110
+1 NOTE https://archive.org/details/NuovoArchivioVeneto16/page/n115/mode/1up
+0 @S8@ SOUR
+1 TITL Retrato de um gambaro
+1 PUBL Pietro Andrea Mattioli, I discorsi, Veneza, 1712. Livro II, página 207
+1 NOTE https://archive.org/details/gri_33125012606600/page/n362/mode/1up
+0 @S9@ SOUR
+1 TITL Nasce Giacomo, filho de Santo e Domenica
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Moniego, nascimentos de 1806, ato 3
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua345364/LmqGejR
+0 @S10@ SOUR
+1 TITL Anna Gambaro casa com Giovanni Favaro
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Moniego, casamentos de 1807, ato 1
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua345351/5d2NZ2x
+0 @S11@ SOUR
+1 TITL Giacomo morre na casa de Giovanni
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Moniego, óbitos de 1807, ato 17
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua345358/LNvdjJy
+0 @S12@ SOUR
+1 TITL Nasce Elisabetta
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Moniego, nascimentos de 1808, ato 22
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua345366/wEnJ7OK
+0 @S13@ SOUR
+1 TITL Giovanni, filho do falecido Santo
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Moniego, óbitos de 1808, ato 24
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua345359/LyXkd41
+0 @S14@ SOUR
+1 TITL Tomaso, filho de Anna, em Scorzè
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Scorzè, nascimentos de 1809, ato 41
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua348789/0naEOOr
+0 @S15@ SOUR
+1 TITL Nasce Anna, neta de Zuanne
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Noale e Moniego, nascimentos de 1810, ato 133
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua345512/w6o3ZJe
+0 @S16@ SOUR
+1 TITL Luigia, e a prova de que Michiele e Santo são irmãos
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Noale e Moniego, nascimentos de 1813, ato 53
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua345515/wXZeZGG
+0 @S17@ SOUR
+1 TITL Nasce Angela
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Noale e Moniego, nascimentos de 1813, ato 82
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua345515/wObdb7N
+0 @S18@ SOUR
+1 TITL Giuseppe Gambaro, de Salzano
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Noale, nascimentos de 1814, ato 91
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua345516/wWN6NWj
+0 @S19@ SOUR
+1 TITL Gambaro da Treviso, ou do Sile
+1 PUBL Giuseppe Boerio, Dizionario del dialetto veneziano, Veneza, 1829. Página 244
+1 NOTE https://archive.org/details/bub_gb_Z6TGQeb-Xd4C/page/n263/mode/1up
+0 @S20@ SOUR
+1 TITL Em Gênova, gàmbao
+1 PUBL Giovanni Casaccia, Dizionario genovese-italiano, Gênova, 1876. Página 401
+1 NOTE https://archive.org/details/dizionariogenove00casauoft/page/n418/mode/1up
+0 @S21@ SOUR
+1 TITL Luigi, de 2 anos
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Pádua, boletins de óbito de dezembro de 1881, imagem 21
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ud17291274
+0 @S22@ SOUR
+1 TITL A família de Giovanni numa folha só
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Folhas de família (fogli di famiglia) de Pádua, caixa (busta) 158, de Gamba a Ganassini, página 114
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua336880/0APz4Mz
+0 @S23@ SOUR
+1 TITL Candido, Clementina e o primeiro filho
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Folhas de família (fogli di famiglia) de Pádua, caixa (busta) 158, página 106
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua336880/LpadAJJ
+0 @S24@ SOUR
+1 TITL O primeiro Gambaro do livro
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 4, página 98, número 27.452
+1 NOTE https://www.museudaimigracao.org.br/uploads/portal/acervo/livros/pdfs/L004_098.pdf
+0 @S25@ SOUR
+1 TITL Antonio Gambaro, ex-militar
+1 PUBL A Província de S. Paulo (hoje O Estado de S. Paulo). Edição de 31 de maio de 1887, página 2
+1 NOTE https://acervo.estadao.com.br/pagina/#!/18870531-3650-nac-0002-999-2-not/busca/Circolo
+0 @S26@ SOUR
+1 TITL Salvatore Gambaro e Rosario
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 6, página 50, família 34910
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=45179&livro=006&pagina=050&familia=34910
+0 @S27@ SOUR
+1 TITL Flamino Gambaro e família
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 9, página 107, família 00611, vapor San Giorgio
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=78117&livro=009&pagina=107&familia=00611
+0 @S28@ SOUR
+1 TITL O protesto do matadouro
+1 PUBL A Província de S. Paulo (hoje O Estado de S. Paulo). Edição de 22 de maio de 1888, página 2
+1 NOTE https://acervo.estadao.com.br/pagina/#!/18880522-3941-nac-0002-999-2-not/busca/Gambaro
+0 @S29@ SOUR
+1 TITL Gio Batta Gambaro e as sete filhas
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 11, página 226, família 02044, vapor Fanfulla
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=102446&livro=011&pagina=226&familia=02044
+0 @S30@ SOUR
+1 TITL A morte de Giovanni, aos 23 anos
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Pádua, registro de óbitos de outubro de 1888, imagem 177
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ud17307985
+0 @S31@ SOUR
+1 TITL Celeste Gambaro e a família, doze pessoas
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 16, página 212, família 01361, vapor Fortunata R.
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=150432&livro=016&pagina=212&familia=01361
+0 @S32@ SOUR
+1 TITL Ernesto e Maria Clorinda, os netos
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Folhas de família (fogli di famiglia) de Pádua, caixa (busta) 158, página 115
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua336880/w9Kg9RW
+0 @S33@ SOUR
+1 TITL Candido volta para perto dos pais
+1 PUBL Archivio di Stato di Padova, no Portale Antenati. Folhas de família (fogli di famiglia) de Pádua, caixa (busta) 158, página 108
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua336880/LorRYMA
+0 @S34@ SOUR
+1 TITL Lorenzo declara que vai para São Paulo
+1 PUBL Archivio di Stato di Rovigo, no Portale Antenati. Boara Polesine, registro de emigração de 1887 a 1896, número 53
+1 NOTE https://antenati.cultura.gov.it/ark:/12657/an_ua37898250/w9jnl4l
+0 @S35@ SOUR
+1 TITL Guglielmo Gambaro, 17 anos, só
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 26, página 18, família 00240, vapor Manilla
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=288731&livro=026&pagina=018&familia=00240
+0 @S36@ SOUR
+1 TITL Lorenzo Gambaro e família
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 26, página 27, família 00364, vapor Manilla
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=289121&livro=026&pagina=027&familia=00364
+0 @S37@ SOUR
+1 TITL Camillo Gambaron, sobrenome parecido
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 26, página 60, família 01021, vapor Bourgogne
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=290588&livro=026&pagina=060&familia=01021
+0 @S38@ SOUR
+1 TITL Candido Gambaro e família
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 26, página 73, família 01211, vapor Città di Napoli
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=291124&livro=026&pagina=073&familia=01211
+0 @S39@ SOUR
+1 TITL Antonio Agambaro, grafia parecida
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 29, página 35, família 00743, vapor Matteo Bruzzo
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=328846&livro=029&pagina=035&familia=00743
+0 @S40@ SOUR
+1 TITL Dez pessoas em Juiz de Fora
+1 PUBL Arquivo Público Mineiro. SA-862, Matrícula Geral dos imigrantes, página 29v, números 1662 a 1671
+1 NOTE https://www.siaapm.cultura.mg.gov.br/acervo/imigrantesdocs/SA-862/76.jpg
+0 @S41@ SOUR
+1 TITL Giovanni, Regina e mais oito
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 29, página 287, família 04933, vapor Vincenzo Florio
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=339859&livro=029&pagina=287&familia=04933
+0 @S42@ SOUR
+1 TITL O trem chega a Eleutério
+1 PUBL O Estado de S. Paulo, em Estações Ferroviárias do Brasil, pesquisa de Ralph M. Giesbrecht. Edição de 20 de outubro de 1891, carta de Itapira
+1 NOTE http://www.estacoesferroviarias.com.br/e/eleuterio.htm
+0 @S43@ SOUR
+1 TITL Eleutério pede uma agência de correio
+1 PUBL O Estado de S. Paulo, em Estações Ferroviárias do Brasil, pesquisa de Ralph M. Giesbrecht. Edição de 31 de outubro de 1891
+1 NOTE http://www.estacoesferroviarias.com.br/e/eleuterio.htm
+0 @S44@ SOUR
+1 TITL Marciliano Gambaro
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 33, página 229, família 02460, vapor Rio de Janeiro
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=409034&livro=033&pagina=229&familia=02460
+0 @S45@ SOUR
+1 TITL Vittorio Gambaro e família
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 41, página 69, família 37850, vapor Matteo Bruzzo
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=506127&livro=041&pagina=069&familia=37850
+0 @S46@ SOUR
+1 TITL Josepha, nascida em Monte Sião
+1 PUBL Paróquia de Monte Sião, no FamilySearch. Batismos de 1893, folha 47
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:66RS-MW24?lang=pt
+0 @S47@ SOUR
+1 TITL O primeiro casamento de Raimondo
+1 PUBL Registro civil de Minas Gerais, índice do FamilySearch. Casamento, registro 214; óbito de Luiza, registro 3871
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:CB4V-8H2M?lang=pt
+0 @S48@ SOUR
+1 TITL O San Gottardo sai de Gênova
+1 PUBL Museu da Imigração do Estado de São Paulo. Lista de bordo BR_APESP_MI_LP_000186, capa
+1 NOTE https://www.museudaimigracao.org.br/uploads/portal/acervo/listas/BR_APESP_MI_LP_000186.pdf
+0 @S49@ SOUR
+1 TITL Pietro e Annunziata, a caminho de Sousas
+1 PUBL Museu da Imigração do Estado de São Paulo. Lista de bordo BR_APESP_MI_LP_000186, família 141
+1 NOTE https://www.museudaimigracao.org.br/uploads/portal/acervo/listas/BR_APESP_MI_LP_000186.pdf
+0 @S50@ SOUR
+1 TITL Pietro e Annunziata Gambaro
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 52, página 94, família 41340, vapor San Gottardo
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=666733&livro=052&pagina=094&familia=41340
+0 @S51@ SOUR
+1 TITL José Gambaro, da Espanha
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 54, página 126, família 43300, vapor Satellite
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=718360&livro=054&pagina=126&familia=43300
+0 @S52@ SOUR
+1 TITL Emilio casa em Monte Sião
+1 PUBL Paróquia de Monte Sião, no FamilySearch. Casamentos de 1891 a 1902, número 819, imagem 103
+1 NOTE https://www.familysearch.org/ark:/61903/3:1:939V-MFSF-7?lang=pt
+0 @S53@ SOUR
+1 TITL Os pais de Geralda casam
+1 PUBL Paróquia de Santa Rita de Caldas, no FamilySearch. Casamentos de 1901, número 8, folha 173
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6BGJ-T494?lang=pt
+0 @S54@ SOUR
+1 TITL O enterro de Messias Pinto Ramalho
+1 PUBL Paróquia de Santa Rita de Caldas, no FamilySearch. Óbitos de 1902, número 80, folha 125
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6B2W-6D91?lang=pt
+0 @S55@ SOUR
+1 TITL Duas famílias que casam entre si
+1 PUBL Paróquia de Santa Rita de Caldas, no FamilySearch. Casamentos de 1903, número 18, e de 1910, número 40
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6BGV-N7L3?lang=pt
+0 @S56@ SOUR
+1 TITL A explosão na Companhia de Gás
+1 PUBL Deutsche Zeitung, na Biblioteca Digital da Unesp, e O Estado de S. Paulo. Deutsche Zeitung de 6 de março de 1908, página 11; O Estado de S. Paulo de 1º de março, página 2
+1 NOTE https://bibdig.biblioteca.unesp.br/items/fbebb4ca-4a21-4d8f-a556-6efad72c753d
+0 @S57@ SOUR
+1 TITL Raimondo casa com Eugenia em Pádua
+1 PUBL Registro civil de Pádua, no FamilySearch. Pádua, casamentos de 1908, ato 171
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:XWRY-D7R2?lang=pt
+0 @S58@ SOUR
+1 TITL A estação de Eleutério
+1 PUBL Álbum da Companhia Mogiana, em Estações Ferroviárias do Brasil, pesquisa de Ralph M. Giesbrecht. Fotografia do álbum da Mogiana, por volta de 1910
+1 NOTE http://www.estacoesferroviarias.com.br/e/eleuterio.htm
+0 @S59@ SOUR
+1 TITL Nasce Giovanni, que deve ser o seu bisavô João
+1 PUBL Registro civil de Pádua, no FamilySearch. Pádua, nascimentos de 1911, parte I, ato 180
+1 NOTE https://www.familysearch.org/ark:/61903/3:1:3QS7-89LB-WNQV?lang=pt
+0 @S60@ SOUR
+1 TITL Josepha casa em Ouro Fino
+1 PUBL Paróquia de Ouro Fino, no FamilySearch. Casamentos de 1913, número 8
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6BGN-V86S?lang=pt
+0 @S61@ SOUR
+1 TITL Luiza, filha de Girolamo
+1 PUBL Paróquia de Ouro Fino, no FamilySearch. Batismos de 1913, número 287, folha 85
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6FDD-Y15Y?lang=pt
+0 @S62@ SOUR
+1 TITL Raimondo Gambaro volta ao Brasil
+1 PUBL Museu da Imigração do Estado de São Paulo. Livro 87, página 195, família 78080, vapor Indiana
+1 NOTE https://www.museudaimigracao.org.br/acervo/registro-de-matricula/detalhes?id=1158694&livro=087&pagina=195&familia=78080
+0 @S63@ SOUR
+1 TITL O outro João: filho de Emilio
+1 PUBL Paróquia de Ouro Fino, no FamilySearch. Batismos de 1914, número 237, folha 46
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6FDD-1MVW?lang=pt
+0 @S64@ SOUR
+1 TITL Raimondo é testemunha em Ouro Fino
+1 PUBL Paróquia de Ouro Fino, no FamilySearch. Casamentos de 1915, número 128
+1 NOTE https://www.familysearch.org/ark:/61903/3:1:939V-MHHP-B?lang=pt
+0 @S65@ SOUR
+1 TITL O batismo de Geralda, sua bisavó
+1 PUBL Paróquia de Ouro Fino, no FamilySearch. Batismos de 1916, número 772
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6FDD-BZKM?lang=pt
+0 @S66@ SOUR
+1 TITL Raimondo e Eugenia, padrinhos de Regina
+1 PUBL Paróquia de Ouro Fino, no FamilySearch. Batismos de 1918, número 236
+1 NOTE https://www.familysearch.org/ark:/61903/3:1:939V-MHSN-R?lang=pt
+0 @S67@ SOUR
+1 TITL Raimondo e Eugenia, padrinhos de Antonio
+1 PUBL Paróquia de Ouro Fino, no FamilySearch. Batismos de 1919, número 123
+1 NOTE https://www.familysearch.org/ark:/61903/3:1:939V-MQDL-K?lang=pt
+0 @S68@ SOUR
+1 TITL Antonio, de 3 anos, no Laranjal
+1 PUBL Paróquia de Monte Sião, no FamilySearch. Óbitos de 1921, número 102
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6BZD-FNGV?lang=pt
+0 @S69@ SOUR
+1 TITL A morte de Regina, aos 82 anos
+1 PUBL Paróquia de Monte Sião, no FamilySearch. Óbitos de 1921, número 147, folha 64
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6BZ6-TMGD?lang=pt
+0 @S70@ SOUR
+1 TITL A morte de Camillo, marido de Carolina
+1 PUBL Paróquia de Monte Sião, no FamilySearch. Óbitos de 1922, número 3
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:6BZD-F1R1?lang=pt
+0 @S71@ SOUR
+1 TITL Federico Gambaro e o comércio de gado
+1 PUBL Gli Italiani nel Brasile, São Paulo, 1924, na Biblioteca Digital da Unesp. Volume 1, página 122
+1 NOTE https://bibdig.biblioteca.unesp.br/items/02418ae1-18a4-4899-8e22-c383236e8792
+0 @S72@ SOUR
+1 TITL Luto em San Fili
+1 PUBL Il Pasquino Coloniale, na Biblioteca Digital da Unesp. Edição de 3 de abril de 1926, número 961
+1 NOTE https://bibdig.biblioteca.unesp.br/items/201f6a97-8a72-4225-9287-1bfe9f7bdcba
+0 @S73@ SOUR
+1 TITL Anna, filha de Raimondo, casa em Ouro Fino
+1 PUBL Registro civil de Minas Gerais, índice do FamilySearch. Ouro Fino, casamento, registro 159
+1 NOTE https://www.familysearch.org/ark:/61903/1:1:XSXG-T75D?lang=pt
+0 @S74@ SOUR
+1 TITL Federico morre na cidade natal
+1 PUBL Correio Paulistano, no Internet Archive. Edição de 19 de fevereiro de 1939, página 6
+1 NOTE https://archive.org/details/1939-fevereiro
+0 @S75@ SOUR
+1 TITL Regina, viúva de Vitorio
+1 PUBL O Estado de S. Paulo. Edição de 16 de março de 1946, página 2
+1 NOTE https://acervo.estadao.com.br/pagina/#!/19460316-21731-nac-0002-999-2-not/busca/Gambaro
+0 @S76@ SOUR
+1 TITL Humberto Gambaro, de Piracicaba
+1 PUBL O Estado de S. Paulo. Edição de 18 de novembro de 1953, página 7
+1 NOTE https://acervo.estadao.com.br/pagina/#!/19531118-24088-nac-0007-999-7-not/busca/Gambaro
+0 @S77@ SOUR
+1 TITL Rua Antonio Gambaro, em Sorocaba
+1 PUBL Câmara Municipal de Sorocaba. Lei nº 1.322, de 24 de maio de 1965
+1 NOTE https://sorocaba.camarasempapel.com.br/Arquivo/Documents/legislacao/image/L13221965.html
+0 @S78@ SOUR
+1 TITL João Gâmbaro e Geralda Mendonça
+1 PUBL Geneanet, árvore de Dominique Roger Chadouteaud. Páginas de João e de Raimundo Gâmbaro, consultadas em dezembro de 2026
+1 NOTE https://gw.geneanet.org/dchadouteaud?lang=pt&n=gambaro&p=joao
+0 @S79@ SOUR
+1 TITL João como filho de Raimondo e Eugenia
+1 PUBL Geneanet, árvore de Eduardo Airton Belotto. Página de Giovanni Gambaro, consultada em dezembro de 2026
+1 NOTE https://gw.geneanet.org/samacadu?lang=pt&n=gambaro&p=giovanni&oc=1
+0 @S80@ SOUR
+1 TITL A árvore coletiva do FamilySearch
+1 PUBL FamilySearch, árvore familiar pública. Fichas de Raimondo, Regina, Candido, Emilio e Geralda, consultadas em dezembro de 2026
+1 NOTE https://ancestors.familysearch.org/pt/KFL4-43F/raimondo-giacomo-gambaro-1868
+0 TRLR

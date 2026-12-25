@@ -1,0 +1,10 @@
+# cópias pessoais de imagens do FamilySearch: não redistribuir
+pesquisa/documentos/
+# anotações internas de conferência
+geradores/revisao/
+.claude/
+.verify/
+__pycache__/
+*.pyc
+*.bak
+.DS_Store

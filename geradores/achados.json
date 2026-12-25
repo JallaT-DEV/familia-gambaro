@@ -1,0 +1,855 @@
+{
+ "fronts": [
+  {
+   "key": "livros",
+   "findings": [],
+   "negatives": [
+    {
+     "query": "Destino e fazendeiro das famílias de Flamino, Celeste, Guglielmo, Lorenzo, Camillo Gambaron, Candido, Giov., Marciliano, Vittorio, Pietro e José",
+     "where": "Páginas originais: livro 009 p. 107, 016 p. 212, 026 p. 018, 027, 060 e 073, 029 p. 287, 033 p. 229, 041 p. 069, 052 p. 094 e 054 p. 126",
+     "result": "Colunas em branco no próprio livro, nas linhas destas 11 famílias. O índice não omitiu nada. Os destinos vizinhos (S. Carlos, Rio das Pedras, Vallinhos, Victoria) são de outras famílias."
+    },
+    {
+     "query": "Navio de Salvatore Gambaro e Rosario (junho de 1887)",
+     "where": "Livro 006, p. 048 a 051",
+     "result": "Não está escrito na lista deles: coluna em branco nas p. 049 e 050 e só um sinal de idem na p. 051. “Bearne” aparece nas listas anterior e seguinte, ambas vindas de Santos, enquanto a deles vem do Rio."
+    },
+    {
+     "query": "Parentesco entre Salvatore Gambaro e Rosario",
+     "where": "Livro 006, p. 050 e 051",
+     "result": "Coluna em branco. A nota final diz que os nº 39 a 69 da lista, onde os dois se encaixam, não constituíam família."
+    },
+    {
+     "query": "Ano escrito na imagem",
+     "where": "Cabeçalhos e colunas de data das 15 páginas",
+     "result": "Só aparece para Salvatore (nota da p. 051), Pietro, José e Raimondo. Nas outras 11 entradas há dia e mês, e o ano vem do índice. Nos livros 009, 011 e 016 o cabeçalho impresso diz só “188_”."
+    },
+    {
+     "query": "Comuna ou província de nascimento, filiação e sobrenome de solteira das mulheres",
+     "where": "As 15 entradas originais",
+     "result": "Nada. Os livros não têm coluna para isso, e as mulheres aparecem só pelo prenome. O único lugar italiano é Padova, como última residência de Raimondo."
+    },
+    {
+     "query": "Auxílio, saída, volumes e observações da família de Gio Batta",
+     "where": "Livro 011, p. 226",
+     "result": "Em branco. Só o destino definitivo está preenchido."
+    },
+    {
+     "query": "Auxílio, saída, destino definitivo, volumes e observações da família de Antº Agambaro",
+     "where": "Livro 029, p. 035",
+     "result": "Em branco. Há só um sinal de idem no destino provisório."
+    },
+    {
+     "query": "Município, fazendeiro, bagagem, número da procura e observações de Raimondo",
+     "where": "Livro 087, p. 195",
+     "result": "Em branco. O destino é só a estação, Eleuterio, sem município nem fazenda."
+    },
+    {
+     "query": "Estação ferroviária Eleutério, Companhia Mogiana, ramal de Itapira",
+     "where": "Busca na web",
+     "result": "Os resultados não trouxeram fonte específica. Achei a página abrindo direto o site estacoesferroviarias.com.br; o endereço alternativo /mogiana_ramais/eleuterio.htm deu erro 404."
+    },
+    {
+     "query": "Fazenda de Candido Campos Novaes em Valinhos",
+     "where": "Busca na web",
+     "result": "Nada encontrado sobre a pessoa ou a fazenda."
+    },
+    {
+     "query": "Qualquer ligação entre estas famílias ou com a família pesquisada",
+     "where": "As 15 entradas originais",
+     "result": "Nenhum indício. As entradas só mostram o mesmo sobrenome ou grafias parecidas."
+    }
+   ]
+  },
+  {
+   "key": "acervos",
+   "findings": [
+    {
+     "id": "acervos-1",
+     "source_url": "https://www.museudaimigracao.org.br/uploads/portal/acervo/listas/BR_APESP_MI_LP_000186.pdf"
+    },
+    {
+     "id": "acervos-3",
+     "source_url": "https://www.siaapm.cultura.mg.gov.br/acervo/imigrantesdocs/SA-862/76.jpg"
+    },
+    {
+     "id": "acervos-11",
+     "source_url": "https://www.museudaimigracao.org.br/uploads/portal/acervo/livros/pdfs/L004_098.pdf"
+    }
+   ],
+   "negatives": [
+    {
+     "query": "Campo sobrenome: Ganbaro, Cambaro, Ghambaro, Ghamb, Gaimb, Garnb, Gauba, Gumbar, Gabbar, Gambav, \"Gam baro\", Gambarr",
+     "where": "Museu da Imigração (https://www.museudaimigracao.org.br/acervo/registro-de-matricula)",
+     "result": "Zero registros em todas. Controle: \"Gambaro\" devolve 32 linhas (inclui Gambarotto, Gambarotta etc.). As famílias Gambaro são só as que já estavam na lista da pesquisa."
+    },
+    {
+     "query": "Campo sobrenome com curinga: G_mbaro, _ambaro, _a_baro, mbaro, G_mb_r, G%baro, Ga__aro, G__baro, Gamb__o, _amb_ro, _am_aro, Gan_aro, Gomb_r, Camb_r, Gembar, Gamarro, Gambero, Gambar, Gambara, Gambari, Gambato, Gambo, Gambu, Gambas",
+     "where": "Museu da Imigração (https://www.museudaimigracao.org.br/acervo/registro-de-matricula)",
+     "result": "Percorri todas as listas. Fora os casos relatados (acervos-11, 16 e 19), nenhum tem idade, navio ou destino que lembre uma família Gambaro. Os Gamarro e Gambero da Hospedaria são famílias espanholas."
+    },
+    {
+     "query": "Campo nome (sobrenome lançado no lugar do prenome): Gambar, G_mbaro, mbaro",
+     "where": "Museu da Imigração (https://www.museudaimigracao.org.br/acervo/registro-de-matricula)",
+     "result": "Só o \"Gambaro\" de 17 anos de 1886 (acervos-11); o outro resultado é um Gambardella, sem relação."
+    },
+    {
+     "query": "interessado = Gambaro",
+     "where": "Museu da Imigração, requerimentos (https://www.museudaimigracao.org.br/acervo/requerimento)",
+     "result": "Só Gambarotto Pietro Vittorio (caixa C07581, processo 165, 8/1/1924), outro sobrenome. Controle: \"Acerbi\" devolve 1."
+    },
+    {
+     "query": "palavra-chave: Gambaro, Gambar, G_mbaro, Eleuterio, Vallinhos, Valinhos",
+     "where": "Museu da Imigração, cartas de chamada (https://www.museudaimigracao.org.br/acervo/cartas)",
+     "result": "Zero. Controles: Cavinato 2, Chimino 1."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Museu da Imigração, iconografias (https://www.museudaimigracao.org.br/acervo/iconografias) e busca geral do site",
+     "result": "Zero. Controle: \"Hospedaria\" devolve centenas de imagens."
+    },
+    {
+     "query": "Lista de bordo das 15 famílias conhecidas da pesquisa, por navio e ano",
+     "where": "Museu da Imigração, listas de bordo (https://www.museudaimigracao.org.br/acervo/passageiros)",
+     "result": "Só a do S. Gottardo (Pietro, 1896) está publicada. Não há lista do Bearn 1887, S. Giorgio, Fanfulla e Fortunata R. 1888, Manilla, Bourgogne, Città di Napoli, Matteo Bruzzo e V. Florio 1891, Rio de Janeiro 1892, Matteo Bruzzo 1893, Satellite 1896 nem Indiana 1913."
+    },
+    {
+     "query": "Leitura integral das imagens, por ser a única lista de dezembro de 1888 e Celeste ter chegado no dia 23",
+     "where": "Museu da Imigração, lista de bordo BR_APESP_MI_LP_000003 (navio \"não consta\", 15/12/1888)",
+     "result": "Nenhum Gambaro."
+    },
+    {
+     "query": "agambaro, cambaro, ganbaro, gombaro, ambazo, ambaso, ganba, gomba, garnb, camba, gumba, ganbo, sambaro, zambaro, marciliano",
+     "where": "Arquivo Público Mineiro (https://www.siaapm.cultura.mg.gov.br), imigrantes",
+     "result": "Zero. A busca \"gamb\" devolve 26 fichas; abri todas. Gambaro só em acervos-3 e acervos-10; os demais são outros sobrenomes."
+    },
+    {
+     "query": "Iniciais Gamb, Agamb, Ganb, Gomb, Camb, Zambar, Sambar, Gabar",
+     "where": "APEES, Projeto Imigrantes (https://imigrantes.es.gov.br/)",
+     "result": "\"Gamb\" devolve 12 sobrenomes e um único Gambaro (Teresa, acervos-14). As outras não trazem grafia compatível. Controle: \"Loss\" devolve 3."
+    },
+    {
+     "query": "Ganbaro, Cambaro, Gombaro, Agambaro; e as listas do V. Florio (set./1891) e do Mentana (set./1890 e jul./1891)",
+     "where": "Arquivo Nacional, Relações de Vapores (dados abertos, 1.328.296 registros)",
+     "result": "Zero para as grafias. As listas desses navios não estão na base: a única lista de Gênova da época do V. Florio (PRJ.7304, 19/9/1891) não tem Gambaro nem os vizinhos da família. Em novembro de 1886 também não há Gambaro."
+    },
+    {
+     "query": "Busca no texto por Gamb, Ganb, Gomb, Camba",
+     "where": "Arquivo Público do Paraná, três catálogos em PDF (https://www.administracao.pr.gov.br/sites/seap/files/documento/2023-04/9.1.pdf ; .../2023-04/09.2.pdf ; .../2023-10/af114_scm_0012-23_-_catalogo_imigracao_vol_3_0.pdf)",
+     "result": "Nenhum Gambaro. Só Gamba, Gambaroski (família polonesa, 1883), Gambirasio e Gambugio. Os volumes 1 e 2 cobrem 43.475 registros novos; o 3, cerca de 10 mil ofícios e requerimentos de 1854 a 1902. O banco principal do site ficou de fora (exige CAPTCHA; ver pistas)."
+    },
+    {
+     "query": "Gambaro, destino Brasil",
+     "where": "CISEI, Gênova (https://www.ciseionline.it/2012/uk_archivio.asp)",
+     "result": "23 fichas, todas iguais às do Museu da Imigração. Nada novo sobre o Brasil. Do total de 209 registros que a busca declara para o sobrenome, li 204."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Trevisani nel Mondo (https://trevisaninelmondo.it/?s=Gambaro)",
+     "result": "O site não tem banco nominal de emigrantes; a busca só devolve notícia atual sem relação."
+    },
+    {
+     "query": "Gambaro, Eleuterio, Itapira",
+     "where": "MUVIT, museu virtual de Minas (https://muvitmg.org.br/?s=Gambaro)",
+     "result": "Nada encontrado. Controle: \"Rovaron\" devolve 1."
+    },
+    {
+     "query": "\"Campos Novaes\"",
+     "where": "Genealogia Paulistana, 9 volumes (archive.org, texto OCR)",
+     "result": "Só no volume I, sempre a mesma família (acervos-8). Não cita fazenda em Valinhos."
+    },
+    {
+     "query": "\"Campos Novaes\"",
+     "where": "Almanaques de Campinas/São Paulo de 1873 e 1885 (archive.org, texto OCR)",
+     "result": "Nada. Negativo fraco: o OCR é ruim."
+    },
+    {
+     "query": "Nome da fazenda de Cândido de Campos Novaes em Valinhos",
+     "where": "Prefeitura de Valinhos; Adauto Damasio (Resgate, 2025); Áurea Pereira da Silva, \"Engenhos e fazendas de café em Campinas (séc. XVIII - séc. XX)\", Anais do Museu Paulista, v. 14, n. 1, 2006, p. 81-119 (https://www.redalyc.org/pdf/273/27314104.pdf); cerca de dez buscas na web",
+     "result": "Não encontrado. O artigo de Áurea Pereira da Silva, 40 páginas sobre fazendas de Campinas, não cita Campos Novaes."
+    }
+   ]
+  },
+  {
+   "key": "noale",
+   "findings": [
+    {
+     "id": "noale-1",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua345351/5d2NZ2x",
+     "transcription": "Oggi Martedì tre Febbrajo mille ottocento sette alle ore dieci della mattina [...] sono comparsi per contrarre Matrimonio Giovanni Favaro detto Nanarello dell’età d’anni ventidue professione agricoltore domiciliato in Scorzè Circondario di Noale figlio del quondam Nicola Favaro, e della Santa Zannusa, ed Anna Gambaro d’anni venti professione Agricoltrice domiciliata in Muniego figlia di Giovanni Gambaro, e della Mattia Chinelato professione villici domiciliati in Muniego [...] Secondo l’atto di Nascita di Anna Gambaro in data ventiun Novembre mille settecento ottanta sei, che assicura esser ella nata li venti Novembre anno sudetto dal legitimo Matrimonio di Giovanni Gambaro con Mattia Chinelato [...] Quarto il consenso pure in iscritto di Giovanni Gambaro, e di Mattia Chinelato Genitori della Sposa in data venticinque Gennajo prossimo passato",
+     "translation_pt": "Hoje, terça-feira, 3 de fevereiro de 1807, às dez horas da manhã [...] compareceram para contrair matrimônio Giovanni Favaro, detto Nanarello, de 22 anos, agricultor, domiciliado em Scorzè, Circunscrição de Noale, filho do falecido Nicola Favaro e de Santa Zannusa, e Anna Gambaro, de 20 anos, agricultora, domiciliada em Moniego, filha de Giovanni Gambaro e de Mattia Chinelato, camponeses domiciliados em Moniego [...] Segundo, a certidão de nascimento de Anna Gambaro, de 21 de novembro de 1786, que atesta ter ela nascido em 20 de novembro do dito ano do legítimo matrimônio de Giovanni Gambaro com Mattia Chinelato [...] Quarto, o consentimento, também por escrito, de Giovanni Gambaro e de Mattia Chinelato, pais da noiva, de 25 de janeiro último"
+    },
+    {
+     "id": "noale-2",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua345359/LyXkd41",
+     "transcription": "Cantone, e Comune di Noale, Moniego, Cappelletta Sabbato otto Ottobre milleottocentotto ore otto della mattina. [...] si è trasferito alla casa abitata nella Sezione di Moniego da Pietro q.m Giovanni Carnio di anni cinquantasei, agricoltore, dove ha riconosciuto il cadavere di Maddalena Ancilloto [...] Presenti alla ricognizione furono il nominato Pietro Carnio suocero della defonta, e Giovanni q.m Santo Gambaro di anni sessanta agricoltore, vicino di abitazione, non parente",
+     "translation_pt": "Cantão e Município de Noale, Moniego, Cappelletta, sábado, 8 de outubro de 1808, oito horas da manhã. [...] dirigiu-se à casa habitada, na Seção de Moniego, por Pietro, filho do falecido Giovanni Carnio, de 56 anos, agricultor, onde reconheceu o cadáver de Maddalena Ancilloto [...] Estiveram presentes ao reconhecimento o dito Pietro Carnio, sogro da falecida, e Giovanni, filho do falecido Santo Gambaro, de 60 anos, agricultor, vizinho de moradia, não parente"
+    },
+    {
+     "id": "noale-3",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua345515/wXZeZGG",
+     "transcription": "Sezione di Moniego Domenica undici Aprile milleottocentotredici alle ore cinque della sera. Si è presentato al sottoscritto Aggiunto Michiele Gambaro di Giovanni di anni trentacinque, campagnuolo, domiciliato nella detta Sezione, portando seco un infante di sesso feminino nata alle ore una di questa sera nella di lui casa, a cui fu imposto il nome di Luigia. Il suddetto Michiele Gambaro ha pure dichiarato essere la neonata figlia propria, e di Teresa di Pietro Vian di anni trentacinque, villica, giugali, domiciliati uniti nella detta casa. Testimonj [...] furono Alberto del fu Giovanni Berto di anni cinquantasei, campanaro, non parente, e Santo di Giovanni Gambaro di anni trenta, campagnuolo, fratello del notificante, domiciliati ammendue nella detta Sezione.",
+     "translation_pt": "Seção de Moniego, domingo, 11 de abril de 1813, às cinco da tarde. Apresentou-se ao abaixo assinado Adjunto Michiele Gambaro, filho de Giovanni, de 35 anos, camponês, domiciliado na dita Seção, trazendo consigo uma criança do sexo feminino, nascida à uma da tarde de hoje na casa dele, a quem foi dado o nome de Luigia. O dito Michiele Gambaro declarou ainda que a recém-nascida é filha dele e de Teresa, filha de Pietro Vian, de 35 anos, camponesa, casados, domiciliados juntos na dita casa. As testemunhas [...] foram Alberto, filho do falecido Giovanni Berto, de 56 anos, sineiro, não parente, e Santo, filho de Giovanni Gambaro, de 30 anos, camponês, irmão do declarante, ambos domiciliados na dita Seção."
+    },
+    {
+     "id": "noale-6",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua345364/LmqGejR",
+     "transcription": "Il Giorno Ventinove Settembre Milleottocentosei [...] Si è presentato al Sottoscritto Ufficiale dello Stato Civille Santo Gambaro di anni Ventitre, Mesi Sei, domicilliato in Moniego, Lavorator di Campagna portando Secco un Infante di Sesso Mascolino, Nato il Giorno di Hieri ventiotto Settembre all’ora Otto pomeridiane a cui fù posto il nome di Giacomo. Il sudetto Santo Gambaro ha pure dichiarato essere Figlio il Neonato di lui medesimo di professione Lavoratore di Campagna domicilliato in Moniego, e di Domenica Favaro detta Nanarello della medema Professione sua legittima Consorte domicilliata in Moniego con esso.",
+     "translation_pt": "No dia 29 de setembro de 1806 [...] apresentou-se ao abaixo assinado Oficial do Estado Civil Santo Gambaro, de 23 anos e 6 meses, domiciliado em Moniego, trabalhador do campo, trazendo consigo uma criança do sexo masculino, nascida ontem, 28 de setembro, às oito da noite, a quem foi dado o nome de Giacomo. O dito Santo Gambaro declarou ainda que o recém-nascido é filho dele mesmo, trabalhador do campo domiciliado em Moniego, e de Domenica Favaro, detta Nanarello, da mesma profissão, sua legítima esposa, domiciliada em Moniego com ele."
+    },
+    {
+     "id": "noale-7",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua345358/LNvdjJy",
+     "transcription": "Comune di Muniego-Capelletta li 19. diecinove Agosto mille otto cento sette. Il sottoscritto Angelo Garon Uff. dello Stato Civile dietro l’avviso pervenutogli si è trasferito all’abitazione di Giovanni Gambaro in Muniego, ove à riconosciuto il cadavere di Giacomo Gambaro morto oggi diecinove Agosto alle ore una antimeridiane nell’età di Mesi undici condizione villico vissuto in Muniego. Presenti alla ricognizione furono Santo Gambaro d’anni ventiquattro di professione agricoltore Padre del defunto, e Pietro Carnio di anni cinquanta, di professione villico, di Muniego; quali Testimonj unitamente dichiarano, che il sudetto Giacomo Gambaro è nato in Muniego da Santo Gambaro, e da Domenica Favaro giugali villici, domiciliati attualmente in Muniego.",
+     "translation_pt": "Município de Moniego-Cappelletta, 19 de agosto de 1807. O abaixo assinado Angelo Garon, Oficial do Estado Civil, avisado, dirigiu-se à moradia de Giovanni Gambaro em Moniego, onde reconheceu o cadáver de Giacomo Gambaro, morto hoje, 19 de agosto, à uma da manhã, com 11 meses de idade, de condição camponesa, que viveu em Moniego. Estiveram presentes Santo Gambaro, de 24 anos, agricultor, pai do falecido, e Pietro Carnio, de 50 anos, camponês, de Moniego; as testemunhas declaram juntas que o dito Giacomo Gambaro nasceu em Moniego de Santo Gambaro e de Domenica Favaro, casal de camponeses, hoje domiciliados em Moniego."
+    },
+    {
+     "id": "noale-8",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua345366/wEnJ7OK",
+     "transcription": "Giorno di Martedì diciasette Maggio anno mille ottocento otto alle ore dieci della mattina. Si è presentato al sottoscritto Uff.le dello Stato Civile Santo Gambaro dell’età d’anni venticinque domiciliato in Muniego di professione agricoltore portando seco un’infante di sesso feminile nata jeri alle ore tre della mattina in casa di esso presentante situata in Muniego a cui fu imposto il nome di Elisabetta. Il sudetto Santo Gambaro à pure dichiarato esser sua figlia la neonata, e di Domenica Favero sua moglie d’anni ventitre agricoltrice seco lui domiciliata in Muniego.",
+     "translation_pt": "Terça-feira, 17 de maio de 1808, às dez da manhã. Apresentou-se ao abaixo assinado Oficial do Estado Civil Santo Gambaro, de 25 anos, domiciliado em Moniego, agricultor, trazendo consigo uma criança do sexo feminino, nascida ontem às três da manhã na casa do declarante, em Moniego, a quem foi dado o nome de Elisabetta. O dito Santo Gambaro declarou ainda que a recém-nascida é filha dele e de Domenica Favero, sua esposa, de 23 anos, agricultora, domiciliada com ele em Moniego."
+    },
+    {
+     "id": "noale-9",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua345512/w6o3ZJe",
+     "transcription": "Sezione di Moniego Mercordì quattordici Novembre milleottocentodieci alle ore due della sera. Si è presentato al sottoscritto Ufficiale dello Stato Civile Santo di Zuanne Gambaro di anni ventisette, campagnuolo, domiciliato nella detta Sezione, portando seco un infante di sesso feminino nata alle ore dieci della mattina di jeri nella di lui casa, a cui fu imposto il nome di Anna. Il suddetto Santo Gambaro ha pure dichiarato essere la neonata figlia propria e di Domenica qm Niccolò Favaro detto Nanarello di anni ventisette, villica, giugali, domiciliati uniti nella detta casa.",
+     "translation_pt": "Seção de Moniego, quarta-feira, 14 de novembro de 1810, às duas da tarde. Apresentou-se ao abaixo assinado Oficial do Estado Civil Santo, filho de Zuanne Gambaro, de 27 anos, camponês, domiciliado na dita Seção, trazendo consigo uma criança do sexo feminino, nascida às dez da manhã de ontem na casa dele, a quem foi dado o nome de Anna. O dito Santo Gambaro declarou ainda que a recém-nascida é filha dele e de Domenica, filha do falecido Niccolò Favaro, detto Nanarello, de 27 anos, camponesa, casados, domiciliados juntos na dita casa."
+    },
+    {
+     "id": "noale-10",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua345515/wObdb7N",
+     "transcription": "Sezione di Moniego Domenica sei Giugno milleottocentotredici alle ore sei circa della sera. Si è presentato al sottoscritto Aggiunto Santo Gambaro di Giovanni di anni trenta, campagnuolo, domiciliato nella detta Sezione, portando seco un infante di sesso feminino nata alle ore undici circa di questa mattina nella di lui casa, a cui fu imposto il nome di Angela. Il suddetto Santo Gambaro ha pure dichiarato essere la neonata figlia propria, e di Domenica del fu Nicolò Favaro di anni ventinove, villica, giugali, domiciliati uniti nella detta casa.",
+     "translation_pt": "Seção de Moniego, domingo, 6 de junho de 1813, por volta das seis da tarde. Apresentou-se ao abaixo assinado Adjunto Santo Gambaro, filho de Giovanni, de 30 anos, camponês, domiciliado na dita Seção, trazendo consigo uma criança do sexo feminino, nascida por volta das onze da manhã de hoje na casa dele, a quem foi dado o nome de Angela. O dito Santo Gambaro declarou ainda que a recém-nascida é filha dele e de Domenica, filha do falecido Nicolò Favaro, de 29 anos, camponesa, casados, domiciliados juntos na dita casa."
+    },
+    {
+     "id": "noale-14",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua348789/0naEOOr",
+     "transcription": "Questo giorno Mercordì sei del mese di Settembre, anno mille ottocento nove alle ore dieci della mattina si è presentato al sottoscritto Ufficiale dello Stato Civile Giovanni Favero detto Nanarello quondam Nicolò, di anni ventiquattro, di professione villico, domiciliato in Scorzè portando seco un’Infante di sesso mascolino, nato jeri alle ore dodeci del mezzogiorno nel Colmello di Levada, Comun di Scorzè, a cui fù imposto il nome di Tomaso. Il sudetto Giovanni Favero hà pure dichiarato essere il Neonato di lui Figlio, e di Anna Gambaro figlia di Giovanni di lui moglie, di anni ventitrè, villica, e domiciliata in Scorzè.",
+     "translation_pt": "Nesta quarta-feira, 6 de setembro de 1809, às dez da manhã, apresentou-se ao abaixo assinado Oficial do Estado Civil Giovanni Favero, detto Nanarello, filho do falecido Nicolò, de 24 anos, camponês, domiciliado em Scorzè, trazendo consigo uma criança do sexo masculino, nascida ontem ao meio-dia no Colmello de Levada, Município de Scorzè, a quem foi dado o nome de Tomaso. O dito Giovanni Favero declarou ainda que o recém-nascido é filho dele e de Anna Gambaro, filha de Giovanni, sua esposa, de 23 anos, camponesa, domiciliada em Scorzè."
+    },
+    {
+     "id": "noale-19",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua345516/wWN6NWj",
+     "transcription": "Giovedì diecinove Maggio milleottocentoquattordici alle ore cinque della sera. Si è presentato al sottoscritto Aggiunto Angelo Balaso del fu Steffano di anni quarantauno, campagnuolo, domiciliato nel Colmello Cerva di questa Comune [...] Il suddetto Angelo Balaso ha pure dichiarato essere il neonato figlio proprio, e di Maria Mariga di Gerolamo detto Giroto di anni ventitre, Villica, giugali [...] Testimonj alla presentazione, ed alla notificazione furono Giuseppe Gambaro del fu Giuseppe di anni quarantaquattro circa, campagnuolo, compare del notificante, domiciliato nella Comune di Salzan di questo Cantone, e Serafin Modenato del fu Antonio di anni sessantauno, Custode di questa Chiesa Parrocchiale, non parente",
+     "translation_pt": "Quinta-feira, 19 de maio de 1814, às cinco da tarde. Apresentou-se ao abaixo assinado Adjunto Angelo Balaso, filho do falecido Steffano, de 41 anos, camponês, domiciliado no Colmello Cerva deste Município [...] O dito Angelo Balaso declarou ainda que o recém-nascido é filho dele e de Maria Mariga, filha de Gerolamo, detto Giroto, de 23 anos, camponesa, casados [...] As testemunhas da apresentação e da notificação foram Giuseppe Gambaro, filho do falecido Giuseppe, de cerca de 44 anos, camponês, compadre do declarante, domiciliado no Município de Salzano, deste Cantão, e Serafin Modenato, filho do falecido Antonio, de 61 anos, zelador desta igreja paroquial, não parente"
+    }
+   ],
+   "negatives": [
+    {
+     "query": "Todo Gambaro como recém-nascido, pai, mãe, avô ou testemunha, ato por ato em todos os volumes online",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Noale, Moniego, Cappelletta e Briana, Nati 1806-1815: índice an_ua345507; volumes an_ua345364 a 345366 e an_ua345509 a 345517",
+     "result": "Só os atos de Noale citados em noale-2 a noale-13 e em noale-19. Nenhuma criança Gambaro registrada em 1807, 1811, 1812, 1814 e 1815. Nos atos que existem, os únicos casais Gambaro com filhos são Santo e Domenica Favaro e Michiele e Teresa Vian."
+    },
+    {
+     "query": "Atos originais de Rosa Gambaro (25/12/1806) e de Giacomo Gambaro (5/7/1809), que estão no índice",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Noale, Nati: ato n. 9 de 1806 (Moniego) e ato n. 98 de 1809",
+     "result": "Não estão online. O volume de Moniego de 1806 termina no ato n. 8, e o de 1807 começa em 1º de março. Não há volume de nascimentos de 1809 para nenhuma das quatro localidades. Os pais das duas crianças continuam desconhecidos."
+    },
+    {
+     "query": "Todo Gambaro como falecido, cônjuge, pai, mãe ou testemunha, ato por ato",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Noale e frações, Morti 1806-1815: índice an_ua345494; volumes an_ua345357 a 345360 e an_ua345496 a 345505",
+     "result": "Um só falecido Gambaro: o menino Giacomo (noale-7). Os outros nomes parecidos são os descartados em noale-21 e noale-22. Lacunas: em 1808 (an_ua345498) faltam o verso da folha 11 e a última página; em 1810 (an_ua345500) falta o verso da folha 6. O índice cobre esses anos e não traz outro Gambaro, mas uma menção como testemunha pode ter escapado."
+    },
+    {
+     "query": "Óbito de Giovanni Gambaro (nascido c. 1745-1748) e de Mattia Chinelato",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Noale, índice de óbitos 1806-1811 (letras C e G) e tabelas alfabéticas de 1812 a 1815",
+     "result": "Nenhum dos dois. A única Chinellato é Pasqua, de Briana (2/3/1814, ato n. 27). Mattia estava viva em 25/1/1807, e Giovanni ainda era tratado como vivo em 28/10/1814: os óbitos devem ser posteriores a 1815 ou de outra paróquia."
+    },
+    {
+     "query": "Gambaro como noivo, noiva, pai, mãe ou testemunha; casamentos Michiele Gambaro × Teresa Vian, Santo Gambaro × Domenica Favaro e Giovanni Gambaro × Mattia Chinelato",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Noale e frações, Matrimoni 1806-1814: an_ua345350 a 345353 e an_ua345483 a 345492 (216 atos)",
+     "result": "Só o casamento de Anna Gambaro (noale-1). Os outros três não aparecem: devem ser anteriores a 1806 ou de outra paróquia. A folha com os atos 20 a 22 de 1811, que falta em an_ua345488, foi lida na segunda cópia (an_ua37960013, pp. 17-19). Não há volume de casamentos de 1815 online."
+    },
+    {
+     "query": "Proclamas com um Gambaro",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Noale 1806-1814 e Moniego 1806-1809, Matrimoni, pubblicazioni: an_ua345345 a 345348 e an_ua345473 a 345481",
+     "result": "Só os de Giovanni Favaro e Anna Gambaro, de janeiro de 1807. Não abri os volumes de proclamas de Cappelletta e de Briana (an_ua343093 a 343099 e an_ua342856)."
+    },
+    {
+     "query": "Giovanni Gambaro, nascido c. 1830, marido de Regina Vian, e a família dele",
+     "where": "Registros napoleônicos de Noale, Moniego e Scorzè, 1806-1815",
+     "result": "Não aparece nem poderia: os registros acabam em 1815. O único casal Gambaro-Vian achado é Michiele Gambaro e Teresa Vian, com uma filha, Luigia (1813). Nenhum documento lido liga esse casal a Giovanni e Regina."
+    },
+    {
+     "query": "Todo Gambaro, ato por ato",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Scorzè, Nati 1806-1815: an_ua348783 a 348801 (números ímpares), 528 atos",
+     "result": "Só os atos de noale-11, noale-14 a noale-17 e noale-20. Nenhum pai de sobrenome Gambaro e nenhum filho de Michiele e Teresa Vian. Algumas páginas de 1814 (8, 10 e 12) estão desbotadas."
+    },
+    {
+     "query": "Gambaro como noivo, noiva, pai, mãe ou testemunha",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Scorzè, Matrimoni 1806-1815: an_ua348739 a 348757 (números ímpares), 106 atos",
+     "result": "Nenhum noivo ou noiva Gambaro. Só Lucia Gambaro, como mãe, em 1810 (n. 7) e 1812 (n. 4). Não abri os proclamas (an_ua348717 a 348735)."
+    },
+    {
+     "query": "Óbito de Gambaro adulto ou idoso, sobretudo Antonio e Olivo, e filhos de mãe Gambaro",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Scorzè, Morti 1806-1815: an_ua348761 a 348779 (números ímpares), 428 atos",
+     "result": "Nenhum óbito de Gambaro. Só os dois meninos Tomaso Favero (noale-14 e noale-15) e a esposa de Angelo Prete, detto Gambaro (noale-20). Antonio e Olivo morreram antes de 1806 ou fora de Scorzè."
+    },
+    {
+     "query": "Letra G",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, frações de Scorzè: Cappella, Matrimoni 1807-1815 (an_ua346723); Peseggia, Cappella e Gardigiano, índice de Morti 1806-1814 (an_ua346745)",
+     "result": "Nenhum Gambaro. Não abri os nascimentos de Peseggia de 1806 a 1814 (an_ua346761 a 346769)."
+    },
+    {
+     "query": "Letra G",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Zero Branco, índices 1806-1815 de Nati (an_ua350558), Morti (an_ua350539) e Matrimoni (an_ua350515)",
+     "result": "Nenhum Gambaro. A letra G dos óbitos de 1811 (p. 18) está desbotada."
+    },
+    {
+     "query": "Letra G",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Sant’Alberto, com Rio San Martino: índices de Matrimoni 1806-1810 (an_ua348214) e de Morti 1806-1811 (an_ua348230)",
+     "result": "Nenhum Gambaro. Nascimentos não vistos."
+    },
+    {
+     "query": "Letra G",
+     "where": "Antenati, Archivio di Stato di Venezia, Stato civile napoleonico, Martellago: índices de Nati e Morti 1806-1815 (an_ua363338 e an_ua363315) e de Matrimoni 1806-1811 (an_ua363289); Maerne 1806-1814 (an_ua20066430, an_ua20066427 e an_ua20066432)",
+     "result": "Nenhum Gambaro."
+    },
+    {
+     "query": "Qualquer registro civil napoleônico",
+     "where": "Portale Antenati, busca de registros por localidade: Salzano e Robegano",
+     "result": "Nenhum registro online: a busca devolve “Nessun risultato trovato”. A família de Giuseppe Gambaro de Salzano (noale-19) só pode ser seguida nos livros da paróquia."
+    },
+    {
+     "query": "Letra G das tabelas alfabéticas",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Santa Maria di Sala: Caselle de’ Ruffi, índices de Nati (an_ua343523) e Morti (an_ua343513) 1806-1810, Nati 1812-1815 (an_ua343528 a 343531) e Morti 1812-1815 (an_ua343518 a 343521); Sant’Angelo di Sala, Nati e Morti 1812-1814 (an_ua348278 a 348280 e an_ua348269 a 348271)",
+     "result": "Nenhum Gambaro, com cobertura parcial. Nascimentos: as tabelas de Caselle de 1812 e 1815 cobrem também Sant’Angelo; de 1814 li as tabelas das duas seções; de 1813, só a de Caselle. Óbitos: li as tabelas de Caselle de 1814 e 1815. Os volumes sem tabela no início (óbitos de 1812 e 1813 nas duas seções; em Sant’Angelo, também os óbitos de 1814 e os nascimentos de 1812 e 1813) foram vistos só nos primeiros atos. O ano de 1811 e os casamentos não foram vistos."
+    },
+    {
+     "query": "Letra G",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Trebaseleghe: tabelas de Nati 1812-1815 (an_ua349362, 349364, 349366 e 349368) e de Morti 1812, 1814 e 1815 (an_ua349340, 349344 e 349346); Morti 1813 ato por ato (an_ua349342, 100 atos); tabelas de Matrimoni 1812-1814 (an_ua349320, 349322 e 349324)",
+     "result": "Nenhum Gambaro. As tabelas só listam o recém-nascido, o falecido ou os noivos, não as mães nem as testemunhas. Não vi os volumes de 1806 a 1811 nem os de nascimentos e óbitos de Silvelle, Fossalta e Sant’Ambrogio; a tabela de casamentos de 1812 já inclui noivos de Silvelle e Fossalta."
+    },
+    {
+     "query": "Todo Gambaro, nas tabelas e nos atos",
+     "where": "Antenati, Archivio di Stato di Padova, Stato civile napoleonico, Massanzago: Nati 1812-1815 (an_ua345120 a 345123) e Morti 1812-1815 (an_ua345109 a 345112)",
+     "result": "Nenhum Gambaro. Os volumes de 1806 a 1811 não foram vistos."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Portale Antenati: Piombino Dese (121 volumes) e Mirano (77 volumes)",
+     "result": "Não pesquisei. Ficaram fora do tempo desta frente."
+    }
+   ]
+  },
+  {
+   "key": "veneto",
+   "findings": [
+    {
+     "id": "veneto-8",
+     "transcription": "Gambaro Luigi. Età: anni 2 mesi 8 circa. Giorno in cui è avvenuta la morte: 30 Novembre 1881. Malattia prima: Bronchite N 67. Brentelle il dì 1mo Dicembre 1881. [assinatura ilegível]",
+     "translation_pt": "Luigi Gambaro. Idade: 2 anos e 8 meses, aproximadamente. Dia da morte: 30 de novembro de 1881. Primeira doença: bronquite, n.º 67. Brentelle, 1.º de dezembro de 1881."
+    },
+    {
+     "id": "veneto-9",
+     "source_url": "https://antenati.cultura.gov.it/ark:/12657/an_ua37898250/w9jnl4l"
+    }
+   ],
+   "negatives": [
+    {
+     "query": "Gambaro, Gambaron, Gambaran, Agambaro em todas as páginas",
+     "where": "Archivio di Stato di Rovigo, registro de emigração de Boara Polesine 1887-1896 (Portale Antenati, an_ua37898250), imagens 1 a 54",
+     "result": "Só três entradas Gambaro: n. 42 (Regina), n. 53 (Lorenzo) e n. 121 (Pasqua). Nada de Guglielmo, Camillo, Antonio e Lucia, Flaminio, Gio Batta, Celeste, Vittorio nem Pietro e Annunziata. A coluna dos declarantes foi lida com segurança; a das anotações, onde ficam as esposas, pode ter escapado algum nome. Não vi entradas entre fevereiro de 1889 e janeiro de 1891, nem em 1892, então Marciliano (março de 1892) não pôde ser testado ali. O n. 96 é «Gambato», outro sobrenome."
+    },
+    {
+     "query": "registros semelhantes para outros municípios",
+     "where": "Portale Antenati, busca de registros por tipologia «Documenti di emigrazione»",
+     "result": "Só dois no portal inteiro: Boara Polesine 1887-1896 e Grignano Polesine 1918-1929. Não há equivalente para Noale, Adria, Villadose, San Martino di Venezze ou Padova."
+    },
+    {
+     "query": "Lorenzo, Regina ou Pasqua Gambaro, filhos de Domenico",
+     "where": "Archivio di Stato di Rovigo, Ruolo della popolazione de Boara, 1865 (an_ua37898882, 156 imagens)",
+     "result": "Nenhum Gambaro nas linhas vistas. Leitura não exaustiva: na maioria das imagens 4 a 56 só vi as cinco ou seis primeiras linhas, a imagem 155 não abriu e a resolução era baixa. Há uma «Sattin Caterina» na imagem 80."
+    },
+    {
+     "query": "Gambaro e variantes",
+     "where": "Archivio di Stato di Rovigo, índice de população de 1880, S. Francesco G-Q (an_ua37898237), imagens 3 a 17",
+     "result": "Nenhum «Gambaro»; apenas «Gambaran Camillo» e sobrenomes diferentes (Gambari, Gambarotti, Gambarin)."
+    },
+    {
+     "query": "Capuzzo, Cappuzzo, Capuzo, Capu em 1891; Tecchio e Fecchio em 1891; Tecchio e Fecchio Luigi em 1892",
+     "where": "Museu da Imigração, busca no índice de matrículas",
+     "result": "Nenhum casal Francesco Capuzzo 58 e Regina 61. Nenhum Luigi Tecchio ou Fecchio de 56 anos."
+    },
+    {
+     "query": "foglio de Raimondo Gambaro com Eugenia; Antonio com Lucia; Vittorio com Regina",
+     "where": "Archivio di Stato di Padova, fogli di famiglia, busta 158 «Gamba-Ganassini» (an_ua336880)",
+     "result": "Não há foglio de Raimondo. As demais folhas Gambaro não combinam: Antonio Filippo e Santa Feltrin (p. 102), Clemente e Colomba Lincetto (p. 110), Florindo e Caterina Marega, com filho Vittorio nascido em Venezia em 31/05/1867 (p. 112), Lorenzo solteiro morto em 1888 (p. 117). O Vittorio de 1867 não serve para o de 32 anos em 1893."
+    },
+    {
+     "query": "Gambaro com Raimondo, Celeste, Flaminio, Natale, Vittorio; Gambaro em Padova; Gambarro, Gambero, Gambar em Padova",
+     "where": "Portale Antenati, busca nominal",
+     "result": "Raimondo 0, Celeste 0, Flaminio 0, Natale 0, Vittorio 1 (Genova, 1895, incompatível). Gambaro em Padova: 8 registros, todos de mortes entre 1875 e 1894, nenhum de Raimondo ou Eugenia. Variantes em Padova: 0."
+    },
+    {
+     "query": "mortes de 1896 a 1913 ligadas a Raimondo e Eugenia",
+     "where": "Portale Antenati, Padova, relações de morte",
+     "result": "O índice nominal praticamente termina em 1894-1895. Teste com o nome Maria: 430 resultados em 1894, 1 em 1895 e 0 depois. A ausência ali não prova nada. Também não há nascimentos nem casamentos de Padova de 1896 a 1913 no portal."
+    },
+    {
+     "query": "nascimentos e casamentos de 1857 a 1890",
+     "where": "Portale Antenati, registros civis de Noale, Adria, Villadose, San Martino di Venezze, Vigonza, Legnaro, Villafranca Padovana e Ponte San Nicolò",
+     "result": "Só há registros do período napoleônico (1806-1815) para esses municípios. Os nascimentos de 1859 a 1875 em Noale não estão on-line no portal."
+    },
+    {
+     "query": "Gio Batta com Maria, Flaminio com Giulia, Lorenzo com Teresa, Vittorio com Regina, Pietro com Annunziata, Salvatore com Rosario, Antonio com Lucia; e Domenico, Pasqua, Doralice, Genoveffa, Albina, Geremia, Emilia, Raimondo",
+     "where": "antenati-italiani.org, busca por prenome com sobrenome Gambaro",
+     "result": "Nenhum casal com essas combinações e nenhum traço da família de Lorenzo. Datas e lugares ficam ocultos sem login."
+    },
+    {
+     "query": "Gambaro em Adria, Noale e Rovigo",
+     "where": "antenati-italiani.org, listas de eventos por município e busca de casais",
+     "result": "A partir da página 5, e nas listas filtradas, o site exige login. Parei ali. As páginas abertas chegam só até 1856 em Adria, 1794 em Noale e 1858 em Rovigo. Villadose mostra Riccardo 1863 e Pietro 1869: um só nome compatível com pietro_1896, não aceito."
+    },
+    {
+     "query": "Flaminio, Celeste, Doralice, Geremia, Albina, Annunziata, Raimondo",
+     "where": "Lista local de 435 registros Gambaro extraídos do Portale Antenati",
+     "result": "Nenhuma combinação para as famílias da Hospedaria. Salvatore Gambaro, nascido em Napoli em 30/03/1861, é um só nome e fica três anos fora da idade de salvatore_1887; não aceito."
+    },
+    {
+     "query": "morte de Maria Antonia Gambaro em 01/08/1884, indicada no foglio",
+     "where": "Portale Antenati, Padova, mortes de julho e agosto de 1884 (an_ua17298222), imagens 152 a 167",
+     "result": "Não está nas imagens vistas nem no índice nominal. Busca não exaustiva."
+    },
+    {
+     "query": "municípios de giobatta_1888, flamino_1888, salvatore_1887, guglielmo_1891, agambaro_ant_1891, marciliano_1892, pietro_1896 e Pietro Gambaro 1891 (Minas)",
+     "where": "Todas as fontes acima",
+     "result": "Nenhuma combinação de três nomes compatíveis em idade. Continuam sem município de origem."
+    }
+   ]
+  },
+  {
+   "key": "sobrenome",
+   "findings": [
+    {
+     "id": "sobrenome-2",
+     "source_url": "https://archive.org/details/bub_gb_Z6TGQeb-Xd4C/page/n263/mode/1up",
+     "transcription": "GAMBARO D'AQUA DOLCE o GAMBARO DA TREVISO o DEL SIL s. m. Gambero; Granchio o Cancro, detto da Linn. Cancer Astacus. […] ANDÀR AVANTI COME I GAMBARI, detto figur. Fare come il gambero o Muoversi come il gambero, vale Dare a dietro […] EL ME PAR UN GAMBARO COTO, Parere in viso un gambero arrostito, Dicesi di chi è rosso in viso smoderatamente. […] GAMBARÀRO, s. m. Granchiaio, Raccoglitore o venditore di granchi.",
+     "translation_pt": "Gambaro de água doce, ou gambaro de Treviso, ou do Sile: lagostim, chamado por Lineu Cancer Astacus. […] Andar para a frente como os gambari, em sentido figurado: recuar. […] 'Parece-me um gambaro cozido': diz-se de quem tem o rosto vermelho demais. […] Gambararo: apanhador ou vendedor de caranguejos."
+    },
+    {
+     "id": "sobrenome-5",
+     "source_url": "https://archive.org/details/gri_33125012606600/page/n362/mode/1up"
+    },
+    {
+     "id": "sobrenome-6",
+     "source_url": "https://archive.org/details/dizionariogenove00casauoft/page/n418/mode/1up"
+    },
+    {
+     "id": "sobrenome-10",
+     "source_url": "https://archive.org/details/codicediplomati00glorgoog/page/n358/mode/1up"
+    },
+    {
+     "id": "sobrenome-17",
+     "source_url": "https://archive.org/details/attidellasocietl22cava/page/n263/mode/1up",
+     "transcription": "Millesimo CXLIIII mense ienuarii indicione VI. LIBELLUS BALDI COLICELLI. ET BALDI PANIS PARATI. ET SORORIS EIUS. ET FILIORUM ALBERICI DE UALLE. ET QUARTERII. ET GAMBARI. ET SECAFENI EX PARTE ALGUDE MONACHE ET CONSORTUM.",
+     "translation_pt": "Ano 1144, mês de janeiro, indicção 6. Contrato de Baldo Colicello, de Baldo Panis Paratus e sua irmã, dos filhos de Alberico de Valle, de Quarterio, de Gambaro e de Secafeno, da parte da monja Alguda e consortes."
+    },
+    {
+     "id": "sobrenome-23",
+     "source_url": "https://archive.org/details/HistoriaePatriaeMonumenta9/page/n630/mode/1up",
+     "transcription": "consilio quindecim antianorum ciuitatis ianue in sufficienti et legiptimo numero congregatorum et illorum qui interfuerunt nomina sunt hec. obertus de paxano calsolarius prior […] manuel blanchus draperius. illarius gambarus notarius. angellus marruffus.",
+     "translation_pt": "o conselho dos quinze anciãos da cidade de Gênova, reunidos em número suficiente e legítimo; os nomes dos presentes são estes: Oberto de Paxano, sapateiro, prior […] Manuel Blanco, negociante de panos; Ilario Gambaro, notário; Angelo Marruffo."
+    },
+    {
+     "id": "sobrenome-27",
+     "source_url": "https://archive.org/details/i-libri-commemoriali-della-republica-di-venezia.-tomo-i/page/n49/mode/1up",
+     "transcription": "Andrea Gambaro falegname di S. Giac. dall' Orio, con moglie, un figlio ed una figlia, s. a. s. 35 di gr., mall. Rizerio Cuor di ferro di S. Giac. dall' Orio",
+     "translation_pt": "Andrea Gambaro, carpinteiro de San Giacomo dall'Orio, com mulher, um filho e uma filha, salário anual [?] de 35 soldos de grossos, fiador Rizerio Cuor di Ferro, de San Giacomo dall'Orio"
+    },
+    {
+     "id": "sobrenome-29",
+     "source_url": "https://archive.org/details/NuovoArchivioVeneto16/page/n115/mode/1up"
+    },
+    {
+     "id": "sobrenome-30",
+     "source_url": "https://archive.org/details/ArchivioVeneto24/page/n59/mode/1up",
+     "transcription": "Famiglie Cittadine aggregate ai Consigli per meriti dopo la serrata. […] Gambari […] 1425 17 Febbraio e 1462 / 1581: Cattalogo delle Famiglie capaci delli Consigli, et Ufficii della Magnifica Comunità di Chioza: […] Un' altra persona de S. Giacomo Gambaro q.m S. Piero […] Zanin Gambaro",
+     "translation_pt": "Famílias cidadãs agregadas aos Conselhos por méritos depois do fechamento. […] Gambari […] 17 de fevereiro de 1425 e 1462 / 1581: Catálogo das famílias aptas aos Conselhos e Ofícios da Magnífica Comunidade de Chioggia: […] outra pessoa do senhor Giacomo Gambaro, filho do falecido senhor Piero […] Zanin Gambaro"
+    }
+   ],
+   "negatives": [
+    {
+     "query": "verbete Gambaro",
+     "where": "archive.org, Emidio De Felice, Dizionario dei cognomi italiani, 1978 (bwb_O6-AZU-866)",
+     "result": "Só empréstimo com login; acesso negado (403). Não consultado."
+    },
+    {
+     "query": "Caffarelli e Marcato, I cognomi d'Italia; Olivieri, estudo sobre os sobrenomes e a toponímia do Vêneto",
+     "where": "Internet aberta e archive.org",
+     "result": "Nenhum exemplar aberto encontrado. De Olivieri só abri o Dizionario di toponomastica lombarda (1931)."
+    },
+    {
+     "query": "Gambaro, Gambarus, Gambari no texto OCR",
+     "where": "archive.org, Annali genovesi di Caffaro e continuadores (annaligenovesidi01caff, annaligenovesidi02caff, annaligenovesid00angegoog, annaligenovesid00margoog)",
+     "result": "Nenhuma ocorrência."
+    },
+    {
+     "query": "Gambaro, Gambari",
+     "where": "archive.org, Ascheri, notas sobre a reunião das famílias em alberghi em Gênova, 1846 (bub_gb_W_m544H0ElcC)",
+     "result": "Nenhuma ocorrência: não há sinal de que os Gambaro tenham sido agregados a um albergo. Depende da qualidade do OCR."
+    },
+    {
+     "query": "Gambaro e variantes no OCR",
+     "where": "archive.org, Atti della Società Ligure di Storia Patria, vols. 6, 7, 8, 9, 10, 11, 13, 25, 36, 40, 44, 47-48",
+     "result": "Nenhuma pessoa com o sobrenome. O vol. 38 traz só o 'protonotario Gambaro', que é Gambara. Os vols. 1, 3, 14, 17, 43 e 49 trazem só sócios dos séculos XIX e XX."
+    },
+    {
+     "query": "Gambaro e variantes no OCR",
+     "where": "archive.org, Giornale Ligustico, vols. 2, 4, 6, 9, 12-15 e 17-21",
+     "result": "Nenhuma ocorrência. Os vols. 11 e 22 estão sem OCR e não contam como negativo."
+    },
+    {
+     "query": "Gambaro, Gambarus, Gambari",
+     "where": "archive.org, Verci, Storia della Marca Trivigiana (vols. 5-8, 11-12, 19-20 e outros dois tomos) e Storia degli Ecelini (vols. 1 e 3)",
+     "result": "Nenhuma ocorrência. Não achei Gambaro em Treviso ou Noale antes do índice de 1682-1685."
+    },
+    {
+     "query": "Gambaro e variantes no OCR",
+     "where": "archive.org, Archivio Veneto (24 volumes) e Nuovo Archivio Veneto (mais de 30 volumes)",
+     "result": "Fora os volumes citados nos achados, nenhuma pessoa com o sobrenome. Alguns volumes estão sem OCR (Nuovo Archivio Veneto 5, 10 e nova série 7)."
+    },
+    {
+     "query": "Gambaro",
+     "where": "archive.org, Predelli, Libri commemoriali II; Cicogna, Inscrizioni veneziane I, II, V e VI; três outras obras de Tassini",
+     "result": "Nenhuma ocorrência."
+    },
+    {
+     "query": "Gambaro em Noale, Salzano e Zero Branco nos séculos XVI e XVII; estimi de Treviso; cittadini originari de Veneza",
+     "where": "WebSearch",
+     "result": "Nenhuma fonte que cite um Gambaro. Só aparecem o índice antenati-italiani.org e a ficha do testamento de Vicenza de 1700."
+    },
+    {
+     "query": "testamento de Gio Maria Gambaro, 26/02/1700, notário Gardesani",
+     "where": "Archivio di Stato di Vicenza (archiviodistatovicenza.cultura.gov.it/?p=16877)",
+     "result": "Site não respondeu em várias tentativas. A ficha foi vista apenas no resultado de busca."
+    },
+    {
+     "query": "arquivo de família Gambaro",
+     "where": "Soprintendenza archivistica della Liguria (sabliguria.cultura.gov.it), PDF 'Gambaro'",
+     "result": "Site não respondeu, inclusive na segunda tentativa."
+    },
+    {
+     "query": "teses e edições com Gambaro; estudo da Universidade de Milão sobre os Gambara",
+     "where": "unitesi.unive.it, air.unimi.it, iris.cnr.it, HathiTrust, digitale-sammlungen.de, Google Books",
+     "result": "Bloqueados por verificação antirrobô ou erro 403. Parei nesses sites, sem contornar."
+    },
+    {
+     "query": "Gambaro",
+     "where": "archive.org, busca de texto completo",
+     "result": "O serviço estava fora do ar. A pesquisa foi feita item por item no OCR, portanto não é exaustiva."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Rietstap, Armorial général, 1ª ed., 1861 (bub_gb_TU4EAAAAIAAJ)",
+     "result": "Não localizado; o brasão aparece só na 2ª edição (1884)."
+    },
+    {
+     "query": "verbete Gambaro",
+     "where": "Fétis, Biographie universelle des musiciens, 1ª ed., t. III, 1837 (biographieuniver003ft)",
+     "result": "Sem verbete no OCR; Gambaro aparece só como editor na lista de obras de outro músico."
+    },
+    {
+     "query": "Pietro Andrea Gammaro ou Gambaro, jurista de Bolonha",
+     "where": "Treccani, Dizionario Biografico degli Italiani",
+     "result": "Página não encontrada; a família 'dal Gambaro' de Bolonha ficou só como pista."
+    },
+    {
+     "query": "Gambaro, Gambari",
+     "where": "edizionicafoscari.it, três capítulos sobre cidadãos venezianos",
+     "result": "Nenhuma ocorrência."
+    },
+    {
+     "query": "Griselda Gambaro",
+     "where": "Perfil (Argentina) e portal histórico da cidade de Buenos Aires",
+     "result": "Erros 404 e 403. A morte foi confirmada por outros quatro veículos."
+    }
+   ]
+  },
+  {
+   "key": "jornais",
+   "findings": [
+    {
+     "id": "jornais-1",
+     "source_url": "https://bibdig.biblioteca.unesp.br/items/fbebb4ca-4a21-4d8f-a556-6efad72c753d",
+     "transcription": "Deutsche Zeitung: “— Sonnabend Vormittag arbeitete der 46 Jahre alte Vittorio Gambaro, ein Italiener, in der Gasanstalt an einer Vakuumpumpe. Dieselbe explodierte. Der unglückliche Arbeiter wurde fünf Meter weit fortgeschleudert und war auf der Stelle tot.” O Estado de S. Paulo: “EXPLOSÃO — Na manhan de hontem, em uma das secções das officinas da Companhia de Gaz, no Braz, deu-se um desastre lamentavel, de que resultou a morte de um operario. Eram pouco mais de 11 horas da manhan, quando o operario Victorio Cambano se occupava em reparar uma bomba, onde havia escapamento de ar. Occupando-se na soldadura do pequeno orificio, devido a um attrito, deu-se uma explosão do apparelho e o infeliz operario, apanhado pelo tampo do mesmo, na cabeça, morreu instantaneamente. A victima do desastre contava 46 annos de edade e residia [endereço omitido].”",
+     "translation_pt": "Deutsche Zeitung: Na manhã de sábado, Vittorio Gambaro, de 46 anos, italiano, trabalhava na fábrica de gás, em uma bomba de vácuo. Ela explodiu. O infeliz operário foi arremessado a cinco metros de distância e morreu na hora."
+    },
+    {
+     "id": "jornais-2",
+     "source_url": "https://acervo.estadao.com.br/pagina/#!/19460316-21731-nac-0002-999-2-not/busca/Gambaro",
+     "transcription": "D. REGINA GAMBARO — Faleceu ontem, nesta capital, aos 84 anos de idade, a sra. Regina Gambaro, viuva do sr. Vitorio Gambaro. Deixa os seguintes filhos: Luis, casado com a sra. Emilia Liguori Gambaro; Joana Pereira, casada com o sr. Antonio Pereira; Pedro, casado com a sra. Isabel Gambaro; Maria, Dante e João Gambaro, solteiros. O enterro realiza-se hoje, ás 15 horas, saindo o feretro da [endereço omitido] para o cemiterio do Brás. A familia pede não sejam enviadas coroas nem flores."
+    },
+    {
+     "id": "jornais-10",
+     "source_url": "https://acervo.estadao.com.br/pagina/#!/19531118-24088-nac-0007-999-7-not/busca/Gambaro",
+     "transcription": "HUMBERTO GAMBARO — Faleceu em Piracicaba, aos 61 anos de idade, o sr. Humberto Gambaro. O extinto era casado com d. Beatriz Colet[e/o ?] Gambaro e deixa 8 [?] filhos e 8 netos."
+    },
+    {
+     "id": "jornais-17",
+     "source_url": "https://acervo.estadao.com.br/pagina/#!/18870531-3650-nac-0002-999-2-not/busca/Circolo",
+     "transcription": "Sociedade italiana. — Ante-hon[t]em na sala do Circolo Operaio Ita[l]iano reuniu-se bom numero dos ex-militares do exercito italiano, aqui re[s]identes, afim de discutirem os Estatu[tos da] Sociedade Militi Italiani, os [quaes f]oram lidos, discutidos e appro[vados, p]assando-se em seguida á eleição [do pri]meiro conselho administrativo, para o anno de 1887 a 1888, que ficou assim composto: Presidente, cav. Felice Faraut. [...] Conselheiros. — 1.º Giuseppe Antonio Costabile. 2.º Antonio Vozza. 3.º Giovanni Bruno. 4.º Affonso Piccarelli. 5.º Antonio Gambaro."
+    },
+    {
+     "id": "jornais-19",
+     "source_url": "https://archive.org/details/1939-fevereiro",
+     "transcription": "FREDERICO GAMBARO — Noticias da Italia informam ter fallecido, em S. Fili, provincia de Cosenza, sua cidade natal, o sr. Federico Gambaro, que residiu em São Paulo cerca de cincoenta annos, desenvolvendo sua actividade á testa da “Companhia Simonini, Gambaro e Venturini”, criadores e negociantes de gado. O sr. Federico Gambaro, muito estimado nos meios commerciaes e agricolas, deixa o seu nome ligado a numerosos emprehendimentos commerciaes, entre os quaes o “Frigorifico de Barretos”, em cuja fundação teve papel saliente. O sr. Federico Gambaro, que desapparece aos 76 annos de edade, deixa um sobrinho, o engenheiro Giocondo Gambaro, residente em São Paulo."
+    },
+    {
+     "id": "jornais-20",
+     "source_url": "https://acervo.estadao.com.br/pagina/#!/18880522-3941-nac-0002-999-2-not/busca/Gambaro",
+     "transcription": "[...] Fransisco Sevalz. Frederico Gambaro. Luigi Zarnaciari. Di Giacomo Gaetano. A rogo de José Paz — Frederico Gambaro. Domingos Fruzoli. Vincenzo Guidoni. A rogo de Luiz Christofani — Frederico Gambaro. [...]"
+    },
+    {
+     "id": "jornais-22",
+     "source_url": "https://bibdig.biblioteca.unesp.br/items/02418ae1-18a4-4899-8e22-c383236e8792",
+     "transcription": "L'attuale Ditta Simonini, Gambaro e Cia., è stata fondata nel 1902 dai soci Olinto Simonini, Federico Gambaro e Annibale Venturini e cominciò subito a svolgere un commercio di bestiame su larga scala [...] Federico Gambaro appartiene alla categoria dei veterani del Brasile: nato in Italia nel 1863, venne in San Paolo a soli 16 anni e quando questa magnifica Metropoli, nella quale pulsa oggi una vita intensa e fumano a migliaia le ciminiere delle fabbriche e delle officine, era una piccola e povera cittadina di provincia, a stile coloniale. Egli si è fatto da solo, col lavoro e colla intelligenza: [...] Si dedicò al commercio e ne divenne espertissimo.",
+     "translation_pt": "A atual firma Simonini, Gambaro e Cia. foi fundada em 1902 pelos sócios Olinto Simonini, Federico Gambaro e Annibale Venturini e começou logo a praticar o comércio de gado em larga escala [...] Federico Gambaro pertence à categoria dos veteranos do Brasil: nascido na Itália em 1863, veio para São Paulo com apenas 16 anos, quando esta magnífica metrópole, na qual hoje pulsa uma vida intensa e fumegam aos milhares as chaminés das fábricas e das oficinas, era uma pequena e pobre cidadezinha de província, de estilo colonial. Ele se fez sozinho, com o trabalho e com a inteligência: [...] Dedicou-se ao comércio e tornou-se muito experiente nele."
+    },
+    {
+     "id": "jornais-23",
+     "source_url": "https://bibdig.biblioteca.unesp.br/items/201f6a97-8a72-4225-9287-1bfe9f7bdcba",
+     "transcription": "UN LUTTO. Al sig. Federico Gambaro, socio della cospicua ditta Simonini, Gambaro & Cia., é pervenuta da S. Fili, provincia di Cosenza, la triste notizia della morte del fratello sig. Francesco Gambaro che risiedette molti anni in S. Paulo conquistando larghe amicizie e salda estimazione per la bontá dell'anima, per le sue geniali intraprendenze e per la sinceritá e per la saldezza del suo patriottismo. Prendono il lutto, oltre il fratello sig. Federico Gambaro, i figliuoli dell'estinto signori Davide ed Ing. Giocondo, qui residenti, ed i cognati signori Salvatore e Luigi Lo Gelso e la signora D. Francesca Lo Gelso Medici. A tutti questi nostri distinti connazionali le nostre condoglianze.",
+     "translation_pt": "Um luto. Ao sr. Federico Gambaro, sócio da importante firma Simonini, Gambaro & Cia., chegou de San Fili, província de Cosenza, a triste notícia da morte do irmão, sr. Francesco Gambaro, que residiu muitos anos em São Paulo, conquistando muitas amizades e sólida estima pela bondade de alma, por suas iniciativas engenhosas e pela sinceridade e firmeza de seu patriotismo. Ficam de luto, além do irmão, sr. Federico Gambaro, os filhos do falecido, srs. Davide e eng. Giocondo, aqui residentes, e os cunhados, srs. Salvatore e Luigi Lo Gelso e a sra. d. Francesca Lo Gelso Medici. A todos esses nossos distintos compatriotas, as nossas condolências."
+    }
+   ],
+   "negatives": [
+    {
+     "query": "Gambaro, 1880 a 2020",
+     "where": "Acervo Estadão, busca pública (https://acervo.estadao.com.br/procura/)",
+     "result": "440 ocorrências. Li os recortes das 298 de 1880 a 1969, menos um que veio vazio (18/12/1945, p. 3). Nenhum Gambaro localizado em Campinas, Valinhos, Itapira/Eleutério, Mogi Mirim ou Ribeirão Preto. Nenhum Raimondo, Gerolamo, Candido, Lorenzo, Celeste, Gio Batta, Salvatore, Flamino, Guglielmo ou Marciliano Gambaro. Vi só os recortes pequenos da busca; não abri o leitor de páginas, que é de assinantes. Erros de impressão escapam: o caso de 1908 saiu como “Cambano”."
+    },
+    {
+     "query": "31 grafias parecidas até 1969 (Gambara, Cambaro, Gambarro, Zambaro, Gambaron, Oambaro, Gambnro e outras); depois Gambano, Gambato, Gambaso, Gambaru, Gamboro; e o nome partido em Gam-baro e Gamba-ro",
+     "where": "Acervo Estadão, busca pública",
+     "result": "Li 235 recortes das 31 grafias e 19 das cinco últimas. Serviram para achar Luiz e Feliz “Cambaro” e para separar o sobrenome Gambara. Nada novo para o interior. Cambano, Camharo, Agambaro e Gambaros: zero. Gam-baro: 14 ocorrências verdadeiras; Gamba-ro: 47 candidatas, quase todas falsas. Não li Gambare (40) nem Gambero (118)."
+    },
+    {
+     "query": "Gambaro em 605 títulos do estado de São Paulo (2.939.615 páginas), em 23/12/2026",
+     "where": "Hemeroteca Digital da Biblioteca Nacional (https://memoria.bn.gov.br/)",
+     "result": "1.095 ocorrências de OCR no índice e nenhuma página lida. Ao pedir as imagens, o site exigiu CAPTCHA. Um script que já estava rodando ainda fez dois pedidos; então parei e não voltei ao site. Contagens do Correio Paulistano (bib 090972_04 a _11): 1880-88, 3; 1890-99, 43; 1900-19, 271; 1920-29, 76; 1930-39, 54; 1940-49, 58; 1950-59, 12; 1960-63, 1. A Tribuna de Santos (153931_00 a _09): 281. Praça de Santos (897329): 38. Cidade de Santos (896179): 31. O Commercio de São Paulo (227900): 28. A Gazeta (763900): 25. Gazeta do Povo (892521): 24. Diario Nacional (213829): 17. Correio de S. Paulo (720216): 15. O Combate (830453): 13. O Diário (890383): 13. Jornal de Noticias (583138): 12. Diário da Noite (093351): 11. Diário de Santos (892777): 11. Il Moscone (213535): 9. Il Pasquino Coloniale (359670): 8. Essas contagens incluem erros de OCR."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Hemeroteca Digital da Biblioteca Nacional, títulos locais",
+     "result": "Zero em Gazeta de Campinas (091995 e 823457), Correio de Campinas (305286), Gazeta de Piracicaba (215180), Jornal de Piracicaba (030309), O Piracicaba (215309), O Piracicabano (826391), O Ribeirão Preto (713511), Almanach de Mogy-Mirim 1889 (829129), Almanach do Amparo (707252), O Mogyano (713244), Gl'Italiani in San Paulo (304395) e La Tribuna Italiana (818194). A lista paulista da BN não tem título de Itapira, Jundiaí, Sorocaba ou Valinhos, nem o Fanfulla. Zero de OCR não prova ausência."
+    },
+    {
+     "query": "Expressões exatas: Raimondo, Raymundo, Raimundo, Jeronymo, Candido, Lourenço, Celeste, Flaminio, Attilio, Victorio e Vitorio Gambaro; e Regina, Dante e João Gambaro com a palavra Paulo",
+     "where": "Internet Archive, busca de texto completo (https://archive.org/)",
+     "result": "Zero em cada uma. O OCR troca letras (Carolina saiu “Curolina”), então o zero não prova ausência."
+    },
+    {
+     "query": "Outros nomes exatos: Gerolamo (6), Carolina (6), Germano (4), Humberto (4), Fortunato (3), Federico (6), Luiz (9); com a palavra Paulo: Lorenzo (7), Vittorio (6), Emilio (3), Ernesto (6), Umberto (5), Antonio (79, vi 50), José (36), Pedro (11), Angelo (46), Salvador (2), Bruno (8)",
+     "where": "Internet Archive, busca de texto completo",
+     "result": "Só renderam Carolina, Germano, Humberto, Fortunato, Federico, Luiz, Salvador e Bruno, que estão nos achados. Os demais resultados são de outros lugares ou outras pessoas."
+    },
+    {
+     "query": "Gambaro combinado com cidades e títulos: Itapira (68), Valinhos (50), Vallinhos (12), Mogy Mirim (46), Correio Paulistano (91), Brasil Açucareiro (15), Piracicaba lavrador (85); parciais: Sorocaba (423, vi 50), Piracicaba (454, vi 50), Eleuterio (2.361, vi 50), Campinas (1.170, vi 25)",
+     "where": "Internet Archive, busca de texto completo",
+     "result": "Nenhum item local de Itapira, Valinhos ou Mogi Mirim. Para Sorocaba, Piracicaba, Eleutério e Campinas a lista não foi vista inteira."
+    },
+    {
+     "query": "Obituários: Gambaro finados (349, vi 50); Gambaro faleceu Piracicaba (73, vi 50); Gambaro faleceu Campinas (105, vi 50); Gambaro faleceu Itapira (25, vi todos)",
+     "where": "Internet Archive, busca de texto completo",
+     "result": "Só jornais de Piracicaba de 2024 trouxeram obituários úteis (jornais-37). Nada de Campinas ou Itapira."
+    },
+    {
+     "query": "La Battaglia de março a 12/04/1908 (texto de 6 edições); Correio Paulistano de 17, 18 e 19/11/1953; Correio Paulistano de 1908 e de março de 1946",
+     "where": "Internet Archive, edições específicas",
+     "result": "La Battaglia não cita o acidente da Companhia de Gaz. As três edições de 1953 não trazem Humberto Gambaro. Não localizei ali cópia do Correio Paulistano de 1908 nem de março de 1946."
+    },
+    {
+     "query": "Gambaro nas listas do interior paulista",
+     "where": "Il Brasile e gli Italiani (1906) e Almanak Laemmert de 1900 e 1918-19, no Internet Archive",
+     "result": "Nenhum Gambaro nas listas de Campinas, Vallinhos e Itapira do livro de 1906 (lido em OCR). No Laemmert de 1900 só aparece Edgard, do Rio. No de 1918-19, zero, com OCR parcial."
+    },
+    {
+     "query": "Gambaro (21 resultados), busca aproximada (116) e as grafias Cambaro, Gambarro, Zambaro, Agambaro, Gambnro, Gumbaro, Garnbaro, Gambaio",
+     "where": "Biblioteca Digital da Unesp (https://bibdig.biblioteca.unesp.br/)",
+     "result": "Li todos os textos dos dois primeiros grupos; as outras grafias deram zero. Não li Gambaron (3). O texto pesquisável é cortado em 100 mil caracteres por edição, então o fim de cada jornal fica de fora. Para o início de março de 1908 só existe ali a Deutsche Zeitung; a edição de 13/03/1908 não volta ao acidente."
+    },
+    {
+     "query": "Jornais digitalizados",
+     "where": "Arquivo Público do Estado de São Paulo (https://www.arquivoestado.sp.gov.br/)",
+     "result": "O site respondeu com a tela antirrobô “Pardon Our Interruption”. Parei ali, sem pesquisar."
+    },
+    {
+     "query": "gambaro, 1921 a 1970",
+     "where": "Acervo Folha (https://acervo.folha.com.br/)",
+     "result": "A lista pública mostra 171 resultados, mas a página só abre para assinantes. Parei ali. As 20 datas mais recentes estão nas pistas."
+    },
+    {
+     "query": "Gambaro, 1891 a 1960 e 1961 a 1970",
+     "where": "Diário Oficial do Estado de São Paulo (https://www.imprensaoficial.com.br/DO/BuscaDO2001_11_2.aspx)",
+     "result": "Zero nas duas faixas, mas a busca de controle por Campinas também dá zero de 1891 a 1985. O texto antigo não é pesquisável, então esse zero não prova nada. Abri o doe.sp.gov.br, mas não pesquisei nele."
+    },
+    {
+     "query": "Acervo digital de jornais de Itapira (Cidade de Itapira, Tribuna de Itapira), Valinhos e Sorocaba",
+     "where": "Busca geral na web",
+     "result": "Não localizei acervo digital aberto desses jornais."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Acervo histórico de Jundiaí (https://jundiai.sismu.app/acervo/?q=Gambaro)",
+     "result": "Nenhum resultado."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Centro de Memória da Unicamp (https://atom.cmu.unicamp.br/index.php/informationobject/browse?topLod=0&query=Gambaro)",
+     "result": "Dois resultados, mas as descrições não citam ninguém de sobrenome Gambaro."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Instituto Histórico e Geográfico de Piracicaba (https://www.ihgp.org.br/?s=Gambaro)",
+     "result": "Nada na busca do site. Os livros do cemitério e a Gazeta de Piracicaba que ele oferece não foram lidos; estão nas pistas."
+    }
+   ]
+  },
+  {
+   "key": "ponte",
+   "findings": [
+    {
+     "id": "ponte-2",
+     "source_url": "https://gw.geneanet.org/dchadouteaud?lang=pt&n=gambaro&p=joao"
+    },
+    {
+     "id": "ponte-3",
+     "source_url": "https://gw.geneanet.org/samacadu?lang=pt&n=gambaro&p=giovanni&oc=1"
+    },
+    {
+     "id": "ponte-16",
+     "source_url": "https://sorocaba.camarasempapel.com.br/Arquivo/Documents/legislacao/image/L13221965.html",
+     "transcription": "Art. 1º Fica denominada \"Antonio Gambaro\", a atual rua que se situa na Vila Hortência, travessa da rua Eugênio Mariz, entre as ruas Jorge Kenworthy e Quinzinho de Barros. Parágrafo único. As placas indicativas além do nome, conterão a seguinte expressão: \"Cidadão Emérito 1918 - 1965\"."
+    }
+   ],
+   "negatives": [
+    {
+     "query": "",
+     "where": "",
+     "result": ""
+    },
+    {
+     "query": "",
+     "where": "",
+     "result": ""
+    },
+    {
+     "query": "\"Gambaro\" com cidades, falecimento e famílias italianas",
+     "where": "Google, DuckDuckGo, Bing e Brave",
+     "result": "Google, DuckDuckGo e Brave passaram a exigir verificação de robô; o Bing trouxe resultados irrelevantes. A cobertura por buscador é parcial e não vale como negativo completo."
+    },
+    {
+     "query": "João Gambaro e Geralda Mendonça; Gambaro em Sousas, Valinhos, Vinhedo, Itapira/Eleutério, Ouro Fino, Monte Sião e São Simão",
+     "where": "WebSearch",
+     "result": "Nada sobre essas famílias nos resultados retornados. Não achei livro nem tese que cite Gambaro nessas cidades."
+    },
+    {
+     "query": "árvores Chadouteaud, Belotto e wquick",
+     "where": "Geneanet",
+     "result": "Abriu sem login até o limite de visualizações; depois exigiu login e parei. Por isso não há imagem da página."
+    },
+    {
+     "query": "páginas públicas do sobrenome Gambaro",
+     "where": "MyHeritage",
+     "result": "Bloqueio anti-robô nas oito páginas tentadas. Nada foi aberto."
+    },
+    {
+     "query": "sobrenome Gambaro",
+     "where": "Ancestry",
+     "result": "CAPTCHA. Nada foi aberto."
+    },
+    {
+     "query": "https://www.geni.com/surnames/gambaro",
+     "where": "Geni",
+     "result": "A página do sobrenome redireciona para o login. Não consultado."
+    },
+    {
+     "query": "https://www.wikitree.com/genealogy/GAMBARO",
+     "where": "WikiTree",
+     "result": "Cinco perfis no total; os que têm local são de Gênova e Catanzaro. Nenhum do Brasil."
+    },
+    {
+     "query": "busca por nome, imagens e registros semelhantes",
+     "where": "FamilySearch",
+     "result": "Exigem conta. Usei só páginas de índice e de árvore que abrem por endereço direto."
+    },
+    {
+     "query": "sobrenome Gambaro, local Brasil",
+     "where": "Find a Grave",
+     "result": "Quatro memoriais: dois em Maringá (PR), um em Ouro Fino e um em Inconfidentes (MG). Nenhum na região de Campinas."
+    },
+    {
+     "query": "sobrenome Gambaro, país Brasil",
+     "where": "BillionGraves",
+     "result": "Dezesseis resultados, parte deles de sobrenomes parecidos (Gambarotto, Gambaroski). Nenhum Gambaro na região de Campinas."
+    },
+    {
+     "query": "gambaro; gambar",
+     "where": "SETEC Campinas (falecimentos)",
+     "result": "Zero resultados; a busca de controle funcionou. A base cobre cerca de fevereiro de 2016 a dezembro de 2026 e só procura o nome do falecido, então não alcança as mortes de 1998 e 1999. O robots.txt do site pede para não usar robôs; vi isso depois de cerca de oito consultas e não fiz coleta em massa."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Hora Campinas (página de obituários)",
+     "result": "Nenhuma ocorrência entre 24/02/2021 e 20/12/2026."
+    },
+    {
+     "query": "Gambaro",
+     "where": "A Província, Piracicaba (notas de falecimento)",
+     "result": "Vários Gambaro de Piracicaba e Rio das Pedras (ponte-11 e ponte-12). Nenhum com ligação a Campinas ou Barreiro."
+    },
+    {
+     "query": "Gambaro",
+     "where": "J1 Diário, Rio Claro",
+     "result": "Só \"Gambarotto\", outro sobrenome."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Obituários de Valinhos, Vinhedo, Itapira, Mogi Mirim, Sorocaba e Jundiaí",
+     "result": "Não abri base própria dessas cidades; só foram alcançadas pelos buscadores gerais. Não conta como negativo."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Diário Oficial do Estado de São Paulo",
+     "result": "Não consultado nesta rodada, embora estivesse na lista da tarefa. Não conta como negativo."
+    },
+    {
+     "query": "Gambaro",
+     "where": "ViaCEP (nomes de ruas)",
+     "result": "Nenhuma rua em Campinas, Valinhos, Vinhedo, Itapira, Jundiaí, Mogi Mirim, Mogi Guaçu, Águas de Lindóia, Limeira, Americana e São Paulo. Existem em Sorocaba e Piracicaba. Cidades com CEP único ficam inconclusivas."
+    },
+    {
+     "query": "ementa com \"Gambaro\"",
+     "where": "Leis municipais de Itapira",
+     "result": "Nenhum resultado; a busca de controle trouxe 684. A busca de notícias da Câmara deu erro. No portal de transparência da Câmara fiz duas consultas antes de perceber que o robots.txt pede para não usar robôs, e parei."
+    },
+    {
+     "query": "Gambaro",
+     "where": "Câmara Municipal de Sorocaba",
+     "result": "Dezenove normas e oito proposições, estas só de manutenção de ruas. Nenhuma biografia de Antonio Gambaro. As normas de 1989 a 1993 não foram abertas."
+    },
+    {
+     "query": "Rua Paulo Gambaro",
+     "where": "Leis de Piracicaba (legislacaodigital.com.br) e pirapop.com.br",
+     "result": "Bloqueio anti-robô e erro 403. Não consultado."
+    },
+    {
+     "query": "Gambaro em atas de 2025",
+     "where": "Câmara Municipal de Águas de Lindóia",
+     "result": "Um site pediu reCAPTCHA e o outro não respondeu. Não consultado."
+    },
+    {
+     "query": "nascimentos de Padova em 1911; registros de Villadose, San Martino di Venezze e Ceregnano",
+     "where": "Antenati (Itália)",
+     "result": "O nascimento de 1911 em Padova não está on-line ali; para as outras cidades só há 1806-1815. Nas páginas 103 a 122 do volume 158 das folhas de família não há folha de Raimondo ou Giacomo com Zambolin."
+    },
+    {
+     "query": "Gambaro em \"Nossos avoengos\" e em artigo sobre italianos em Sousas",
+     "where": "IHGP Piracicaba e Centro de Memória da Unicamp",
+     "result": "Nenhuma ocorrência no primeiro (92 páginas) nem na parte lida do segundo."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Família Gambaro</title>
+<meta name="claude:search" content="Árvore genealógica e acervo da família Gambaro, do Vêneto ao interior de São Paulo. Quem abre percorre a árvore em linhas de vida ou em leque, lê registros civis, livros de imigração e jornais antigos com o trecho destacado e traduzido, e segue a linha do tempo, o mapa e a história, com os livros de Pádua, Monte Sião e Ouro Fino. Cada vínculo mostra o grau de prova: documento, provável, hipótese ou informado pela família. Fundo verde-escuro com barras coral; serve também como site de genealogia, álbum de família e arquivo histórico.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..110,400..700&family=Bodoni+Moda:opsz,wght@6..96,400..700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<header class="topo">
+  <button class="marca" data-ir="arvore" aria-label="Gambaro, ir para a árvore">
+    <svg viewBox="0 0 52 52" aria-hidden="true"><g fill="#ff6f52"><path d="M26 50 19 22q7-9 14 0z"/><path d="M24 50 5 30q0-12 11-11z" opacity=".82"/><path d="M28 50 47 30q0-12-11-11z" opacity=".82"/><path d="M22 51 1 42q-2-10 6-11z" opacity=".6"/><path d="M30 51 51 42q2-10-6-11z" opacity=".6"/></g></svg>
+    Gambaro
+  </button>
+  <button class="lupa" id="abre-busca"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>Buscar <kbd>⌘K</kbd></button>
+</header>
+
+<main>
+  <section class="vista" id="arvore" aria-label="Árvore">
+    <svg role="group" aria-label="Linhas de vida da família Gambaro"></svg>
+    <div class="aviso" id="aviso">
+      <button class="fecha" id="fecha-aviso" aria-label="Fechar">×</button>
+      <div id="aviso-texto"></div>
+      <div class="leg" id="legenda"></div>
+    </div>
+  </section>
+
+  <section class="vista rolavel" id="acervo" aria-label="Acervo" hidden>
+    <div class="cab"><div><h1>Acervo</h1><p id="acervo-texto"></p></div></div>
+    <div class="mural" id="mural"></div>
+    <div class="caixa" id="caixa-indice" hidden><table class="indice" id="indice"><thead><tr><th>Data</th><th>Documento</th><th class="some">Arquivo</th><th class="some">Prova</th></tr></thead><tbody></tbody></table></div>
+  </section>
+
+  <section class="vista rolavel" id="tempo" aria-label="Linha do tempo" hidden>
+    <div class="cab"><div><h1>Linha do tempo</h1></div></div>
+    <ol class="tempo" id="relatos"></ol>
+    <ol class="tudo" id="fatos" hidden></ol>
+  </section>
+
+  <section class="vista" id="lugares" aria-label="Lugares" hidden>
+    <svg role="group" aria-label="Mapa dos lugares da família"></svg>
+    <div class="voos" id="voos"></div>
+    <p class="credito">O número soma documentos e fatos do lugar. A linha pontilhada é a rota aproximada. Na viagem de 1891, o porto de saída não está anotado. Mapa: Natural Earth, IBGE e ISTAT/openpolis.</p>
+  </section>
+
+  <section class="vista rolavel" id="historia" aria-label="História" hidden>
+    <nav class="trilho" id="trilho" aria-label="Capítulos"></nav>
+    <article class="artigo">
+      <h1 id="hist-titulo"></h1>
+      <p class="abre" id="hist-abre"></p>
+      <div id="capitulos"></div>
+      <section><h2>O que falta descobrir</h2><p class="quando">Perguntas abertas e o documento que responde cada uma</p><ul class="lista" id="pendencias"></ul></section>
+      <section><h2>Notas</h2><ol class="notas" id="notas"></ol></section>
+    </article>
+  </section>
+</main>
+
+<nav class="abas" aria-label="Seções">
+  <a href="#arvore">Árvore</a><a href="#acervo">Acervo</a><a href="#tempo">Tempo</a><a href="#lugares">Lugares</a><a href="#historia">História</a>
+</nav>
+
+<div class="controles" data-de="arvore">
+  <label class="escolha" id="rotulo-ramo"><span class="sr">Ramo</span><select id="ramo"></select></label>
+  <label class="escolha" id="rotulo-foco" hidden><span class="sr">Centro do leque</span><select id="foco"></select></label>
+  <div class="pilula" id="modo" role="group" aria-label="Forma da árvore"><button data-modo="linhas" aria-pressed="true">Linhas<span class="longo"> de vida</span></button><button data-modo="leque" aria-pressed="false">Leque</button></div>
+  <div class="pilula zoom" role="group" aria-label="Zoom"><button id="menos" aria-label="Diminuir">−</button><button id="caber" aria-label="Ajustar à tela" style="width:62px;font-size:15px"><span id="nivel">100%</span></button><button id="mais" aria-label="Aumentar">+</button></div>
+</div>
+<div class="controles" data-de="acervo" hidden><div class="pilula" id="modo-acervo" role="group" aria-label="Forma do acervo"><button data-modo="mural" aria-pressed="true">Mural</button><button data-modo="indice" aria-pressed="false">Índice</button></div></div>
+<div class="controles" data-de="tempo" hidden><div class="pilula" id="modo-tempo" role="group" aria-label="Forma da linha do tempo"><button data-modo="relatos" aria-pressed="true">Histórias</button><button data-modo="fatos" aria-pressed="false">Todos os fatos</button></div></div>
+<div class="controles" data-de="lugares" hidden><div class="pilula zoom" role="group" aria-label="Zoom do mapa"><button id="mmenos" aria-label="Diminuir">−</button><button id="mmais" aria-label="Aumentar">+</button></div></div>
+
+<aside id="painel" role="complementary" hidden></aside>
+
+<dialog id="visor" aria-label="Documento">
+  <div class="tela"><img alt="" draggable="false"><p id="sem-foto" hidden></p><div class="realce" hidden></div>
+    <div class="barra"><button id="fecha-visor">Fechar</button><span class="conta"></span></div>
+    <div class="rodape"><button id="ant" aria-label="Documento anterior">‹</button><button id="vmenos" aria-label="Diminuir">−</button><button id="vtudo">Página inteira</button><button id="vmais" aria-label="Aumentar">+</button><button id="prox" aria-label="Próximo documento">›</button></div>
+  </div>
+  <div class="ficha" id="ficha"></div>
+</dialog>
+
+<dialog id="busca" aria-label="Buscar">
+  <label class="sr" for="termo">Buscar pessoa, documento ou lugar</label>
+  <input id="termo" type="search" placeholder="Nome, documento ou cidade" autocomplete="off" spellcheck="false">
+  <ul></ul>
+</dialog>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="mapa.js"></script>
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
