@@ -2,7 +2,9 @@
 
 Árvore familiar interativa do sobrenome Gambaro, de Noale, no Vêneto, até Minas Gerais e São Paulo. Cada pessoa, data e parentesco aponta para o documento de onde saiu: registros civis e de igreja, livros de imigração, jornais e livros antigos, com o texto lido e traduzido.
 
-> **Mantenha este repositório privado.** Ele traz nomes de pessoas vivas e imagens de arquivos liberadas só para uso pessoal e de estudo. Veja [Fontes e direitos](#fontes-e-direitos).
+**Abrir a árvore: <https://jallat-dev.github.io/familia-gambaro/>**
+
+> O repositório e o site são públicos. As imagens dos documentos têm regras próprias de uso: veja [Fontes e direitos](#fontes-e-direitos) antes de copiar.
 
 ## O que há no app
 
@@ -14,9 +16,9 @@
 | Lugares | Mapa com 25 lugares e a rota da travessia. |
 | História | A narrativa em capítulos, com notas numeradas e as perguntas em aberto. |
 
-## Abrir
+## Abrir no computador
 
-Não há instalação nem build. Na raiz do repositório:
+Para ver a árvore, basta o [site](https://jallat-dev.github.io/familia-gambaro/). Para rodar uma cópia local, não há instalação nem build. Na raiz do repositório:
 
 ```bash
 python3 -m http.server 8791 --bind 127.0.0.1 --directory gambaro
@@ -33,6 +35,7 @@ gambaro/      o app: HTML, CSS e JavaScript puros
   mapa.js       contornos do mapa
   gambaro.ged   a árvore em GEDCOM 5.5.1, para outros programas (gerado)
   img/          imagens dos documentos; r/ e t/ guardam recortes e miniaturas
+.github/      a publicação automática do site
 geradores/    os dados de origem e os scripts em Python
 pesquisa/     a pesquisa em Markdown: árvore, fontes, buscas e perguntas (gerado)
 ```
@@ -65,6 +68,10 @@ Um documento novo da família também precisa entrar na lista `FAMILIA`, em `mon
 
 `imagens.py`, `recorta.py` e `fixture.py` ficam como registro de como as imagens foram preparadas e o app foi testado. Os dois primeiros dependem dos arquivos originais, que não estão aqui.
 
+## Publicar
+
+Cada push na `main` que muda `gambaro/` atualiza o site pelo GitHub Pages, em [pages.yml](.github/workflows/pages.yml). Só a pasta `gambaro/` vai para o site.
+
 ## Graus de prova
 
 | `nivel` | Significado |
@@ -95,6 +102,8 @@ As perguntas em aberto estão em [pesquisa/Open_Questions.md](pesquisa/Open_Ques
 - **FamilySearch**: só transcrição e link. As imagens não estão no repositório.
 - **Museu da Imigração, Arquivo Público Mineiro, jornais e livros**: a referência e o link estão na ficha de cada documento.
 
-Para tornar o repositório público, seria preciso antes tirar `gambaro/img/` ou conferir a licença de cada imagem, e retirar os nomes das pessoas vivas. Este repositório não concede licença de reuso.
+Este repositório não concede licença de reuso. A licença de cada imagem não foi conferida uma a uma: para usar alguma, consulte o arquivo de origem, indicado na ficha do documento.
+
+As pessoas vivas aparecem só pelo nome. Quem quiser sair da árvore, corrigir um dado ou pedir a retirada de uma imagem pode abrir uma [issue](https://github.com/JallaT-DEV/familia-gambaro/issues).
 
 O método segue o de [autoresearch-genealogy](https://github.com/mattprusak/autoresearch-genealogy).
